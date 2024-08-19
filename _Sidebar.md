@@ -17,7 +17,7 @@
 - [Character Stats Design Document](Character-Stats-Design-Document)
 - [Handling Bonus Points on Level-Up](Handling-Bonus-Points-on-Level‐Up)
 - [Technical Specification: Character Creation System](Technical-Specification%3A-Character-Creation-System)
-- [Technical Specification: Character Level Up and Bonus Point System](Technical-Specification-Character-Level-Up-and-Bonus-Point-System)
+- [Technical Specification: Character Level Up and Bonus Point System](Technical-Specification%3A-Character-Level-Up-and-Bonus-Point-System)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
