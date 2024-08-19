@@ -21,6 +21,7 @@
 - [Technical Specification: Character Creation System](Technical-Specification%3A-Character-Creation-System)
 - [Technical Specification: Character Level Up and Bonus Point System](Technical-Specification%3A-Character-Level-Up-and-Bonus-Point-System)
 - [Technical Approach for Embedding a Script Management System in MUD Server Admin UI](Technical-Approach-for-Embedding-a-Script-Management-System-in-MUD-Server-Admin-UI)
+- [Technical Specification: Hybrid Room System](Technical-Specification%3A-Hybrid-Room-System)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
