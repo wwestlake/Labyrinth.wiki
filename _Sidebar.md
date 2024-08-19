@@ -44,3 +44,5 @@
 ### Examples
 - [Example Language Compiler for MUD](Example-Language-Compiler-for-MUD)
 
+### Trade Studies
+- [Embedding a Scripting Language in the MUD Server](Embedding-a-Scripting-Language-in-the-MUD-Server)
