@@ -24,15 +24,15 @@
 - [Item Types](Item-Types)
 
 ### Mobile App
-- [Labyrinth MUD Mobile App: Technical Specification](Labyrinth-MUD-Mobile-App-Technical-Specification)
-- [Labyrinth MUD Mobile App: Top-Level Requirements Document](Labyrinth-MUD-Mobile-App-Top-Level-Requirements-Document)
+- [Labyrinth MUD Mobile App: Technical Specification](Labyrinth-MUD-Mobile-App%3A-Technical-Specification)
+- [Labyrinth MUD Mobile App: Top-Level Requirements Document](Labyrinth-MUD-Mobile-App%3A-Top-Level-Requirements-Document)
 
 ### Research Documents
-- [Research Document: Character Classes in RPGs](Research-Document-Character-Classes-in-RPGs)
-- [Research Document: Character Generation in RPGs](Research-Document-Character-Generation-in-RPGs)
-- [Research Document: Races in RPGs](Research-Document-Races-in-RPGs)
+- [Research Document: Character Classes in RPGs](Research-Document%3A-Character-Classes-in-RPGs)
+- [Research Document: Character Generation in RPGs](Research-Document%3A-Character-Generation-in-RPGs)
+- [Research Document: Races in RPGs](Research-Document%3A-Races-in-RPGs)
 - [Research on MUD Chat Systems](Research-on-MUD-Chat-Systems)
-- [Research Report: Experience Points and Stat Leveling Systems](Research-Report-Experience-Points-and-Stat-Leveling-Systems)
+- [Research Report: Experience Points and Stat Leveling Systems](Research-Report%3A-Experience-Points-and-Stat-Leveling-Systems)
 
 ### Chat Integration
 - [Chat Box Requirements for React App](Chat-Box-Requirements-for-React-App)
