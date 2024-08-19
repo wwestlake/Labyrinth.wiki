@@ -34,6 +34,9 @@
 - [Research on MUD Chat Systems](Research-on-MUD-Chat-Systems)
 - [Research Report: Experience Points and Stat Leveling Systems](Research-Report%3A-Experience-Points-and-Stat-Leveling-Systems)
 
+### Programming and Automation
+- [MUD Command Language](MUD-Command-Language)
+
 ### Chat Integration
 - [Chat Box Requirements for React App](Chat-Box-Requirements-for-React-App)
 - [ChatHub Integration Guide](ChatHub-Integration-Guide)
