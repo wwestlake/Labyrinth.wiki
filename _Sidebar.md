@@ -15,7 +15,7 @@
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
 - [Character Generator Design Document](Character-Generator-Design-Document)
 - [Character Stats Design Document](Character-Stats-Design-Document)
-- [Handling Bonus Points on Level-Up](Handling-Bonus-Points-on-Level-Up)
+- [Handling Bonus Points on Level-Up](Handling-Bonus-Points-on-Level‐Up)
 - [Technical Specification: Character Creation System](Technical-Specification-Character-Creation-System)
 - [Technical Specification: Character Level Up and Bonus Point System](Technical-Specification-Character-Level-Up-and-Bonus-Point-System)
 
