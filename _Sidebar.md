@@ -10,6 +10,7 @@
 - [Character Architecture for Labyrinth MUD](Character-Architecture-for-Labyrinth-MUD)
 - [Command Processing Architecture with Rules Engine Integration](Command-Processing-Architecture-with-Rules-Engine-Integration)
 - [SignalR Integration Design Document](SignalR-Integration-Design-Document)
+- [Event Driven Architecture for MUD Server with Scripting and SignalR Integration](Event‐Driven-Architecture-for-MUD-Server-with-Scripting-and-SignalR-Integration)
 
 ### Design Documents
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
