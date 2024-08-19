@@ -11,6 +11,7 @@
 - [Command Processing Architecture with Rules Engine Integration](Command-Processing-Architecture-with-Rules-Engine-Integration)
 - [SignalR Integration Design Document](SignalR-Integration-Design-Document)
 - [Event Driven Architecture for MUD Server with Scripting and SignalR Integration](Event‐Driven-Architecture-for-MUD-Server-with-Scripting-and-SignalR-Integration)
+- [MUD Hybrid Room System Architecture](MUD-Hybrid-Room-System-Architecture)
 
 ### Design Documents
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
