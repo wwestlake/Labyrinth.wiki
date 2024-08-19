@@ -40,3 +40,7 @@
 ### Chat Integration
 - [Chat Box Requirements for React App](Chat-Box-Requirements-for-React-App)
 - [ChatHub Integration Guide](ChatHub-Integration-Guide)
+
+### Examples
+- [Example Language Compiler for MUD](Example-Language-Compiler-for-MUD)
+
