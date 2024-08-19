@@ -35,7 +35,7 @@
 - [Research Document: Races in RPGs](Research-Document%3A-Races-in-RPGs)
 - [Research on MUD Chat Systems](Research-on-MUD-Chat-Systems)
 - [Research Report: Experience Points and Stat Leveling Systems](Research-Report%3A-Experience-Points-and-Stat-Leveling-Systems)
-
+- [Axios in React: A Research and Trade off Study](Axios-in-React:-A-Research-and-Trade‐off-Study)
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
 
