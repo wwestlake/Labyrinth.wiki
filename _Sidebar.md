@@ -44,6 +44,7 @@
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
+- [Creating a Practical DSL in F#](Creating-a-Practical-DSL-in-F%23)
 
 ### Chat Integration
 - [Chat Box Requirements for React App](Chat-Box-Requirements-for-React-App)
