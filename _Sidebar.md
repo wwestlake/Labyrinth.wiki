@@ -42,6 +42,7 @@
 - [MUD Room Allocation and Management Research Report](MUD-Room-Allocation-and-Management-Research-Report)
 - [Detailed Error Handling in Event Driven Architectures for MUD Servers](Detailed-Error-Handling-in-Event‐Driven-Architectures-for-MUD-Servers)
 - [Common Gameplay Automations in MUDs](Common-Gameplay-Automations-in-MUDs)
+- [MudLang Concept Document](MudLang-Concept-Document)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
