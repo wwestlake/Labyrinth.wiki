@@ -41,6 +41,7 @@
 - [Axios in React: A Research and Trade off Study](Axios-in-React%3A-A-Research-and-Trade‐off-Study)
 - [MUD Room Allocation and Management Research Report](MUD-Room-Allocation-and-Management-Research-Report)
 - [Detailed Error Handling in Event Driven Architectures for MUD Servers](Detailed-Error-Handling-in-Event‐Driven-Architectures-for-MUD-Servers)
+- [Common Gameplay Automations in MUDs](Common-Gameplay-Automations-in-MUDs)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
