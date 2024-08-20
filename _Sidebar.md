@@ -12,6 +12,7 @@
 - [SignalR Integration Design Document](SignalR-Integration-Design-Document)
 - [Event Driven Architecture for MUD Server with Scripting and SignalR Integration](Event‐Driven-Architecture-for-MUD-Server-with-Scripting-and-SignalR-Integration)
 - [MUD Hybrid Room System Architecture](MUD-Hybrid-Room-System-Architecture)
+- [Architecture for Compiling and Executing C# Code within a MUD Server](Architecture-for-Compiling-and-Executing-C%23-Code-within-a-MUD-Server)
 
 ### Design Documents
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
