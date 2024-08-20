@@ -44,6 +44,7 @@
 - [Detailed Error Handling in Event Driven Architectures for MUD Servers](Detailed-Error-Handling-in-Event‐Driven-Architectures-for-MUD-Servers)
 - [Common Gameplay Automations in MUDs](Common-Gameplay-Automations-in-MUDs)
 - [MudLang Concept Document](MudLang-Concept-Document)
+- [Concept Document for Storing Hierarchical Data in MongoDB](Concept-Document-for-Storing-Hierarchical-Data-in-MongoDB)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
