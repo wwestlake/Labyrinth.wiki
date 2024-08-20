@@ -55,3 +55,4 @@
 
 ### Trade Studies
 - [Embedding a Scripting Language in the MUD Server](Embedding-a-Scripting-Language-in-the-MUD-Server)
+- [Trade offs Between F# Native DSLs and Using FParsec](Trade‐offs-Between-F%23-Native-DSLs-and-Using-FParsec)
