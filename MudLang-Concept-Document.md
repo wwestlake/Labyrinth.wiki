@@ -1,131 +1,120 @@
 # MudLang Concept Document
-##Overview
 
-MudLang is a domain-specific language (DSL) designed to handle the operations and commands of a Multi-User Dungeon (MUD) environment. This language is intended to be flexible and powerful, capable of interfacing with game data via a well-defined system of variables and commands. MudLang is designed as a functional language, enabling developers to write concise, expressive code for MUD operations, leveraging features such as flow control, collection iteration, and functional transformations like map and bind. The language will be implemented using F# and FParsec for parsing and interpreting the language constructs.
+MudLang is a domain-specific language (DSL) designed to enable users and administrators to interact with the game environment in a flexible, powerful, and secure manner. This document outlines the syntax, structure, and key features of MudLang, including the recent addition of function definitions.
 
-##Language Design Goals
-Simplicity and Expressiveness: The language should be easy to learn and use, with a syntax that is intuitive for developers familiar with functional programming concepts.
+## 1. Basic Syntax and Structure
 
-- Separation of Concerns: MudLang should abstract away the specifics of the game implementation, allowing commands and operations to be executed without direct dependence on the underlying game engine.
+Commands in MudLang follow a specific structure:
+- `command [target] [arguments] [options]`
 
-- Functional Paradigm: MudLang will be a functional language, enabling immutability, first-class functions, higher-order functions, and pure functional transformations.
+### Example
+- `attack @target with @weapon`
 
-- Variable Access Flexibility: The language will support a flexible variable system, where variables can be sourced from immediate values, references, or complex objects, allowing the language to be adaptable to different game architectures.
+This command initiates an attack on the specified target using the specified weapon.
 
-- Extensibility: The language should be easily extensible to add new commands, operations, and data sources as the MUD evolves.
+## 2. Accessing User Properties
 
-## Language Components
-1. Variables and Data Access
-- Variables in MudLang are declared and managed through a dictionary that specifies the variable names and their sources. Sources are categorized as:
+You can access various properties of the user or other entities using special tokens:
 
-- Immediate Value: The source contains a direct value (e.g., an integer, string, or boolean).
+- `@user.health` – The user's current health.
+- `@target.name` – The target's name.
+- `@user.inventory` – The user's inventory list.
 
-- Reference: The source is a reference to a location where the value is stored (e.g., a reference to a game state property or database field).
+### Example
+- `give @target @item if @user.health > 50`
 
-- Object Reference: The source refers to an object that contains multiple named values. This allows for accessing complex data structures.
+This command gives an item to the target if the user's health is above 50.
 
-## Variable Declaration Example
-```mudlang
-let playerHealth = source("Player.Health")
-let enemyList = source("GameState.Enemies")
-let itemCount = 10
-```
+## 3. Expressions and Conditional Logic
 
-2. Commands
-MudLang will support standard MUD commands as built-in functions. These commands include but are not limited to:
+You can evaluate expressions and use conditional logic in your commands:
+- `if (@user.health < 20) { say "You are low on health!" }`
 
-- Move: move(direction)
-- Attack: attack(target)
-- Say: say(message)
-- PickUp: pickup(item)
-- Look: look(target)
-Commands operate on the variables and game state, and are expressed as functions that return updated game states or results.
+This command will make the user say "You are low on health!" if their health drops below 20.
 
-Command Example
-```mudlang
-move("north")
-attack("goblin")
-pickup("sword")
-say("Hello, world!")
-```
+## 4. Variables and Assignments
 
-3. Flow Control
-MudLang will include functional flow control constructs to handle decision-making and iterative operations:
+Variables can be created to store values that result from expressions or are required for later use in commands:
+- `let currentHealth = @user.health`
+- `let weapon = @user.weapon`
+- `attack @target with @weapon if currentHealth > 50`
 
-## Conditional Statements:
-- if-then-else for branching logic based on conditions.
-- Pattern Matching:
-- match expressions to destructure and analyze data.
-- Loops and Iteration:
-- for, while, and foreach loops for iterating over collections.
-- Flow Control Example
+This example stores the user's current health and weapon in variables and then attacks the target if the user's health is above 50.
 
-```mudlang
-if playerHealth > 0 then
-    attack("goblin")
-else
-    say("You are too weak to fight!")
-```
+## 5. Function Definitions
 
-4. Functional Operations
-MudLang will embrace functional programming concepts, providing built-in functions for common operations:
+MudLang supports the definition of functions using the `let` syntax. Functions in MudLang are defined as expressions that take arguments and return a result.
 
-- Map: Applies a function to each element in a collection and returns a new collection.
-- Bind: Chains operations, passing the result of one function as the input to another.
-- Filter: Filters a collection based on a predicate.
-- Fold: Accumulates values in a collection into a single result.
-- Functional Operation Example
+### Syntax
+- `let functionName arg1 arg2 = expression`
 
-```mudlang
-let enemyNames = enemyList |> map(fun e -> e.name)
-let totalDamage = enemyList |> map(fun e -> e.damage) |> fold(0, (+))
-let strongEnemies = enemyList |> filter(fun e -> e.health > 50)
-```
+### Example
+- `let add a b = a + b`
+- `let calculateDamage base damageMultiplier = base * damageMultiplier`
+- `let heal amount = if (@user.health + amount > 100) { 100 } else { @user.health + amount }`
 
-5. Built-In Functions and Expressions
-MudLang will include a suite of built-in functions for mathematical operations, string manipulation, and logic operations:
+These examples define:
+1. `add`: A function that takes two arguments, `a` and `b`, and returns their sum.
+2. `calculateDamage`: A function that multiplies a base value by a damage multiplier.
+3. `heal`: A function that heals the user by a given amount, but not exceeding 100 health.
 
-- Arithmetic: +, -, *, /, mod
-- Logical: and, or, not
-- Comparison: =, !=, <, >, <=, >=
-- String Operations: concat, length, substring
-- Expression Example
+### Usage
+Once defined, functions can be used in expressions or as part of commands:
+- `let result = add 5 10`
+- `attack @enemy with @user.weapon if calculateDamage(10, 2) > @enemy.health`
+- `let newHealth = heal 20`
 
-```mudlang
-let totalGold = playerGold + 100
-let isAlive = playerHealth > 0
-let welcomeMessage = concat("Welcome ", playerName)
-```
+This demonstrates how functions can be invoked with arguments and their results stored or used in commands.
 
-6. Reflection and Source Abstraction
-MudLang will use reflection to access and manipulate variables and object references dynamically, allowing the language to interface with various data sources without being tightly coupled to specific game implementation details. This approach makes MudLang versatile and adaptable to different MUD architectures.
+## 6. Looping and Iteration
 
-7. Error Handling
-MudLang will include mechanisms for handling errors gracefully, ensuring robust execution even in complex scenarios. This will include:
+Looping constructs allow repeated actions:
+- `for each @enemy in @room.enemies { attack @enemy with @user.weapon }`
 
-## Try-Catch Mechanisms: To handle exceptions in command execution.
-- Option Types: For safe handling of operations that may return None or Some values.
-- Error Handling Example
+This command attacks each enemy in the room using the user's weapon.
 
-```mudlang
-try
-    let weapon = getItem("sword")
-    attackWith(weapon)
-with
-    | :? ItemNotFoundException -> say("You don't have a sword!")
-```
+## 7. Built-in Functions
 
-## Implementation Strategy
-MudLang will be implemented using F# and FParsec. FParsec will be used to define the grammar and parsing rules of the language, transforming text input into an abstract syntax tree (AST). The F# language's functional features will be leveraged to construct the core of MudLang, ensuring that the language is expressive, powerful, and easy to maintain.
+MudLang includes built-in functions for common tasks, which can be used within commands:
 
-## Parsing with FParsec
-FParsec will parse MudLang scripts into ASTs, which will then be interpreted or compiled into executable actions within the MUD environment. The parser will handle:
+- `@user.getClosestEnemy()`
+- `@room.getItems()`
+- `@user.heal(amount)`
 
-- Lexical analysis: Breaking down input text into tokens.
-- Syntactic analysis: Constructing the AST based on the language grammar.
-- Semantic analysis: Ensuring the correctness of the commands and expressions.
-- Execution Engine
-- The execution engine will interpret the AST generated by the parser, executing commands, evaluating expressions, and interacting with the game state as dictated by the script.
+### Example
+- `heal @user by @user.getItem("healingPotion").power`
 
-## Conclusion
-MudLang is a functional, domain-specific language designed to power MUD operations with a focus on flexibility, expressiveness, and separation from the underlying game engine. By leveraging F#, FParsec, and functional programming principles, MudLang aims to provide a robust platform for creating and managing MUD interactions, enabling developers to write clear, concise, and powerful scripts for their MUD environments.
+This heals the user by the power of the healing potion in their inventory.
+
+## 8. Command Examples
+
+### Attack Command
+- `attack @enemy with @user.weapon if @enemy.distance < 10`
+
+This command attacks the enemy if they are within a distance of 10 units.
+
+### Item Transfer
+- `give @target @item if @user.inventory.has(@item)`
+
+This command gives an item to the target if the item is present in the user's inventory.
+
+### Broadcast Message
+- `broadcast "Server is restarting in 10 minutes!" if @server.time == "10:00 PM"`
+
+This command broadcasts a server-wide message if the server time is 10:00 PM.
+
+### Check and Act
+- `let health = @user.health`
+- `if (health < 20) { say "You are low on health!" }`
+
+This command checks the user's health and makes them say a warning if their health is below 20.
+
+### Using Functions
+- `let damage = calculateDamage(15, 1.5)`
+- `attack @enemy with @user.weapon if damage > @enemy.health`
+
+This example demonstrates the use of a defined function to calculate damage and use it in a command.
+
+## 9. Conclusion
+
+MudLang is a versatile language designed to simplify and enhance interaction within the game environment. The introduction of function definitions further extends its capabilities, allowing for more complex and reusable logic to be encapsulated within the language. This document provides a foundation for using MudLang effectively in various scenarios within the game.
