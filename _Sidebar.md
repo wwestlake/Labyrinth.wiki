@@ -45,7 +45,7 @@
 - [Common Gameplay Automations in MUDs](Common-Gameplay-Automations-in-MUDs)
 - [MudLang Concept Document](MudLang-Concept-Document)
 - [Concept Document for Storing Hierarchical Data in MongoDB](Concept-Document-for-Storing-Hierarchical-Data-in-MongoDB)
-
+- [Concept Document: Enhancing the Command Context System for a MUD](Concept-Document:-Enhancing-the-Command-Context-System-for-a-MUD)
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
 - [Creating a Practical DSL in F#](Creating-a-Practical-DSL-in-F%23)
