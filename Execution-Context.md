@@ -1,10 +1,10 @@
+# Execution Context
 To design a context system that interacts with the Web API objects through interfaces, we need to define a set of interfaces that represent the key entities (ApplicationUser, Character, Room, etc.) and the actions that can be performed on them. These interfaces will be used by the context system to interact with the underlying data while adhering to the SOLID principles, especially dependency inversion.
 
-Step 1: Define the Interfaces
+## Step 1: Define the Interfaces
 Start by defining the interfaces for your key entities in the Labyrinth.Common.Interfaces namespace. These interfaces will include the necessary properties and methods that the context system will need to interact with.
 
-csharp
-Copy code
+```csharp
 namespace Labyrinth.Common.Interfaces
 {
     public interface IApplicationUser
@@ -50,11 +50,12 @@ namespace Labyrinth.Common.Interfaces
 
     // Additional interfaces for other entities like items, inventory, etc.
 }
-Step 2: Define the Context Classes
+```
+
+## Step 2: Define the Context Classes
 In the Labyrinth.Common namespace, define the context classes that will use these interfaces. These classes will manage the state, variables, and history, interacting with the entities through the interfaces.
 
-csharp
-Copy code
+```csharp
 using Labyrinth.Common.Interfaces;
 using System.Collections.Generic;
 
@@ -172,11 +173,11 @@ namespace Labyrinth.Common
         }
     }
 }
-Step 3: Implement the Interfaces in the Web API
+```
+## Step 3: Implement the Interfaces in the Web API
 On the Web API side, you will implement these interfaces in your actual entity classes. This way, the context system interacts only with the interfaces, making it decoupled from the concrete implementations.
 
-csharp
-Copy code
+```csharp
 namespace Labyrinth.API.Entities
 {
     public class ApplicationUser : IApplicationUser
@@ -252,8 +253,10 @@ namespace Labyrinth.API.Entities
         // Implement additional methods and properties as needed
     }
 }
-Step 4: Integration and Testing
-Testing: Write unit tests to ensure that the context system interacts correctly with the interfaces and handles scenarios like variable management, state saving, undo operations, and context switching.
+```
+
+## Step 4: Integration and Testing
+## #Testing: Write unit tests to ensure that the context system interacts correctly with the interfaces and handles scenarios like variable management, state saving, undo operations, and context switching.
 Integration: Inject the appropriate implementations of these interfaces into the context system using dependency injection in the Web API. Ensure that the system is able to dynamically interact with these interfaces during command execution.
-Conclusion
+## Conclusion
 By designing the context system to depend on interfaces rather than concrete implementations, you achieve a more flexible, decoupled architecture. This approach allows you to limit dependencies, adhere to SOLID principles, and simplify testing and maintenance. The interfaces serve as contracts between the context system and the underlying data entities, ensuring that your MUD game remains scalable and maintainable.
