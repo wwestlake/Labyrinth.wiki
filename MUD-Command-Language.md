@@ -5,18 +5,14 @@ This MUD command language allows you to interact with the game environment, acce
 ## 1. Basic Syntax and Structure
 
 Commands follow this structure:
-
+```
 /command [target] [arguments] [options]
-
-shell
-Copy code
+```
 
 ### Example
-
+```
 /attack @target with @weapon
-
-python
-Copy code
+```
 
 This command initiates an attack on the specified target using the specified weapon.
 
@@ -30,10 +26,9 @@ You can access various properties of the user or other entities using special to
 
 ### Example
 
+```
 /give @target @item if @user.health > 50
-
-shell
-Copy code
+```
 
 This command gives an item to the target if the user's health is above 50.
 
@@ -41,36 +36,31 @@ This command gives an item to the target if the user's health is above 50.
 
 You can evaluate expressions and use conditional logic in your commands:
 
+```
 if (@user.health < 20) { /say "You are low on health!" }
-
-sql
-Copy code
+```
 
 This command will make the user say "You are low on health!" if their health drops below 20.
 
 ## 4. Variables and Assignments
 
 You can create variables to store values from the game environment:
-
+```
 /let currentHealth = @user.health
 /let weapon = @user.weapon
 /attack @target with @weapon if currentHealth > 50
-
-python
-Copy code
+```
 
 This stores the user's current health and weapon in variables, and then attacks the target if the user's health is above 50.
 
 ## 5. Looping and Iteration
 
 Looping constructs allow you to perform repeated actions:
-
+```
 /for each @enemy in @room.enemies {
 /attack @enemy with @user.weapon
 }
-
-markdown
-Copy code
+```
 
 This command attacks each enemy in the room using the user's weapon.
 
@@ -83,52 +73,46 @@ Built-in functions provide common tasks and can be used within commands:
 - `@user.heal(amount)`
 
 ### Example
-
+```
 /heal @user by @user.getItem("healingPotion").power
-
-shell
-Copy code
+```
 
 This heals the user by the power of the healing potion in their inventory.
 
 ## 7. Command Examples
 
 ### Attack Command
-
+```
 /attack @enemy with @user.weapon if @enemy.distance < 10
-
-bash
-Copy code
+```
 
 This command attacks the enemy if they are within a distance of 10 units.
 
 ### Item Transfer
-
+```
 /give @target @item if @user.inventory.has(@item)
-
-vbnet
-Copy code
+```
 
 This command gives an item to the target if the item is present in the user's inventory.
 
 ### Broadcast Message
-
+```
 /broadcast "Server is restarting in 10 minutes!" if @server.time == "10:00 PM"
-
-bash
-Copy code
+```
 
 This command broadcasts a server-wide message if the server time is 10:00 PM.
 
 ### Check and Act
-
+```
 /let health = @user.health
 /if (health < 20) {
 /say "You are low on health!"
 }
-
-vbnet
-Copy code
+```
 
 This command checks the user's health and makes them say a warning if their health is below 20.
+
+# Conclusion
 This Markdown document outlines the structure and usage of the MUD command language, including syntax, user property access, conditional logic, looping, built-in functions, and various command examples. It’s formatted for easy copy-pasting into your documentation.
+
+
