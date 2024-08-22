@@ -57,6 +57,7 @@
 
 ### Examples
 - [Example Language Compiler for MUD](Example-Language-Compiler-for-MUD)
+- [Example of Context for Script Execution](Execution-Context)
 
 ### Trade Studies
 - [Embedding a Scripting Language in the MUD Server](Embedding-a-Scripting-Language-in-the-MUD-Server)
