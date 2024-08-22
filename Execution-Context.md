@@ -7,7 +7,7 @@ Start by defining the interfaces for your key entities in the Labyrinth.Common.I
 ```csharp
 namespace Labyrinth.Common.Interfaces
 {
-    public interface IApplicationUser
+    public interface IApplicationUserContext
     {
         string Id { get; }
         string Name { get; }
@@ -18,7 +18,7 @@ namespace Labyrinth.Common.Interfaces
         // Additional properties and methods as needed
     }
 
-    public interface ICharacter
+    public interface ICharacterContext
     {
         string Name { get; }
         int Health { get; set; }
@@ -28,23 +28,23 @@ namespace Labyrinth.Common.Interfaces
         // Additional properties and methods as needed
     }
 
-    public interface IRoom
+    public interface IRoomContext
     {
         string Id { get; }
         string Name { get; }
         List<ICharacter> Enemies { get; }
         List<IExit> Exits { get; }
-        ICharacter FindCharacter(string name);
+        ICharacterContext FindCharacter(string name);
         void AddCharacter(ICharacter character);
         void RemoveCharacter(ICharacter character);
         // Additional properties and methods as needed
     }
 
-    public interface IExit
+    public interface IExitContext
     {
         string Id { get; }
         string Direction { get; }
-        IRoom LeadsTo { get; }
+        IRoomContext LeadsTo { get; }
         // Additional properties and methods as needed
     }
 
@@ -63,7 +63,7 @@ namespace Labyrinth.Common
 {
     public abstract class CommandContext
     {
-        public IApplicationUser User { get; protected set; }
+        public IApplicationUserContext User { get; protected set; }
         public bool IsElevated { get; protected set; }
 
         protected Dictionary<string, object> Variables { get; } = new Dictionary<string, object>();
@@ -123,7 +123,7 @@ namespace Labyrinth.Common
 
     public class AdminContext : CommandContext
     {
-        public AdminContext(IApplicationUser adminUser)
+        public AdminContext(IApplicationUserContext adminUser)
         {
             User = adminUser;
             IsElevated = true;
@@ -135,7 +135,7 @@ namespace Labyrinth.Common
             return User.HasPermission(command);
         }
 
-        public void SetContextForUser(IApplicationUser targetUser)
+        public void SetContextForUser(IApplicationUserContext targetUser)
         {
             SaveState();
             User = targetUser;
@@ -166,7 +166,7 @@ namespace Labyrinth.Common
         public IApplicationUser User { get; }
         public Dictionary<string, object> Variables { get; }
 
-        public ContextHistory(IApplicationUser user, Dictionary<string, object> variables)
+        public ContextHistory(IApplicationUserContext user, Dictionary<string, object> variables)
         {
             User = user;
             Variables = new Dictionary<string, object>(variables);
@@ -180,7 +180,7 @@ On the Web API side, you will implement these interfaces in your actual entity c
 ```csharp
 namespace Labyrinth.API.Entities
 {
-    public class ApplicationUser : IApplicationUser
+    public class ApplicationUser : IApplicationUserContext
     {
         public string Id { get; set; }
         public string Name { get; set; }
@@ -200,7 +200,7 @@ namespace Labyrinth.API.Entities
         // Implement additional methods and properties as needed
     }
 
-    public class Character : ICharacter
+    public class Character : ICharacterContext
     {
         public string Name { get; set; }
         public int Health { get; set; }
@@ -219,7 +219,7 @@ namespace Labyrinth.API.Entities
         // Implement additional methods and properties as needed
     }
 
-    public class Room : IRoom
+    public class Room : IRoomContext
     {
         public string Id { get; set; }
         public string Name { get; set; }
@@ -244,7 +244,7 @@ namespace Labyrinth.API.Entities
         // Implement additional methods and properties as needed
     }
 
-    public class Exit : IExit
+    public class Exit : IExitContext
     {
         public string Id { get; set; }
         public string Direction { get; set; }
