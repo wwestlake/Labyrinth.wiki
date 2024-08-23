@@ -137,37 +137,43 @@ public class MongoDbFixture : IDisposable
 
 2. **Implement the Test Class**:
 
-- `using Xunit;`
-- `using Moq;`
-- `using Moq.AutoMock;`
-- `using Labyrinth.API.Services;`
-- `using Labyrinth.API.Entities.Characters;`
-- `using MongoDB.Driver;`
-- `using System.Threading.Tasks;`
-- `public class CharacterServiceTests : IClassFixture<MongoDbFixture>`
-- `{`
-- `private readonly MongoDbFixture _mongoDbFixture;`
-- `private readonly AutoMocker _mocker;`
-- `public CharacterServiceTests(MongoDbFixture mongoDbFixture)`
-- `{`
-- `_mongoDbFixture = mongoDbFixture;`
-- `_mocker = new AutoMocker();`
-- `}`
-- `[Fact]`
-- `public async Task CreateCharacterAsync_ShouldAddCharacterToDatabase()`
-- `{`
-- `// Arrange`
-- `var characterService = _mocker.CreateInstance<CharacterService>();`
-- `var character = new PlayerCharacter { Name = "Test Character" };`
-- `// Act`
-- `await characterService.CreateCharacterAsync(character.Name, CharacterClass.Warrior, Race.Human);`
-- `var collection = _mongoDbFixture.Database.GetCollection<Character>("Characters");`
-- `var characterFromDb = await collection.Find(c => c.Name == "Test Character").FirstOrDefaultAsync();`
-- `// Assert`
-- `Assert.NotNull(characterFromDb);`
-- `Assert.Equal(character.Name, characterFromDb.Name);`
-- `}`
-- `}`
+```csharp
+using Xunit;
+using Moq;
+using Moq.AutoMock;
+using Labyrinth.API.Services;
+using Labyrinth.API.Entities.Characters;
+using MongoDB.Driver;
+using System.Threading.Tasks;
+
+public class CharacterServiceTests : IClassFixture<MongoDbFixture>
+{
+    private readonly MongoDbFixture _mongoDbFixture;
+    private readonly AutoMocker _mocker;
+    public CharacterServiceTests(MongoDbFixture mongoDbFixture)
+    {
+        _mongoDbFixture = mongoDbFixture;
+        _mocker = new AutoMocker();
+     }
+
+[Fact]
+    public async Task CreateCharacterAsync_ShouldAddCharacterToDatabase()
+    {
+        // Arrange
+        var characterService = _mocker.CreateInstance<CharacterService>();
+        var character = new PlayerCharacter { Name = "Test Character" };
+
+        // Act
+        await characterService.CreateCharacterAsync(character.Name, CharacterClass.Warrior, Race.Human);
+        var collection = _mongoDbFixture.Database.GetCollection<Character>("Characters");
+        var characterFromDb = await collection.Find(c => c.Name == "Test Character").FirstOrDefaultAsync();
+
+        // Assert
+        Assert.NotNull(characterFromDb);
+        Assert.Equal(character.Name, characterFromDb.Name);
+    }
+}
+```
 
 #### 6. Run Tests with Code Coverage in Visual Studio 2022
 
