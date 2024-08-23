@@ -18,19 +18,23 @@ Ensure you have the following installed:
 
 First, create a new test project in your solution using the command line:
 
-- `dotnet new xunit -n Labyrinth.API.UnitTests`
-- `dotnet add Labyrinth.API.UnitTests reference Labyrinth.API`
+```bash
+dotnet new xunit -n Labyrinth.API.UnitTests
+dotnet add Labyrinth.API.UnitTests reference Labyrinth.API
+```
 
 #### 2. Install Necessary NuGet Packages
 
 Navigate to your test project folder and install the following NuGet packages using the command line:
 
-- `cd Labyrinth.API.UnitTests`
-- `dotnet add package xunit --version 2.4.1`
-- `dotnet add package Moq --version 4.16.1`
-- `dotnet add package Moq.AutoMock --version 1.4.0`
-- `dotnet add package Coverlet.Collector --version 3.1.2`
-- `dotnet add package Mongo2Go --version 2.2.29`
+```bash
+cd Labyrinth.API.UnitTests
+dotnet add package xunit --version 2.4.1
+dotnet add package Moq --version 4.16.1
+dotnet add package Moq.AutoMock --version 1.4.0
+dotnet add package Coverlet.Collector --version 3.1.2
+dotnet add package Mongo2Go --version 2.2.29
+```
 
 ### Step-by-Step Setup Using Visual Studio 2022 UI
 
@@ -73,21 +77,23 @@ Navigate to your test project folder and install the following NuGet packages us
    - Select **Edit Project File**.
    - Add the following lines to include the Coverlet collector:
 
-- `<Project Sdk="Microsoft.NET.Sdk">`
-- `<PropertyGroup>`
-- `<TargetFramework>net8.0</TargetFramework>`
-- `</PropertyGroup>`
-- `<ItemGroup>`
-- `<PackageReference Include="xunit" Version="2.4.1" />`
-- `<PackageReference Include="Moq" Version="4.16.1" />`
-- `<PackageReference Include="Moq.AutoMock" Version="1.4.0" />`
-- `<PackageReference Include="Coverlet.Collector" Version="3.1.2" />`
-- `<PackageReference Include="Mongo2Go" Version="2.2.29" />`
-- `</ItemGroup>`
-- `<ItemGroup>`
-- `<DotNetCliToolReference Include="coverlet" Version="3.1.2" />`
-- `</ItemGroup>`
-- `</Project>`
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>net8.0</TargetFramework>
+</PropertyGroup>
+<ItemGroup>
+<PackageReference Include="xunit" Version="2.4.1" />
+<PackageReference Include="Moq" Version="4.16.1" />
+<PackageReference Include="Moq.AutoMock" Version="1.4.0" />
+<PackageReference Include="Coverlet.Collector" Version="3.1.2" />
+<PackageReference Include="Mongo2Go" Version="2.2.29" />
+</ItemGroup>
+<ItemGroup>
+<DotNetCliToolReference Include="coverlet" Version="3.1.2" />
+</ItemGroup>
+</Project>
+```
 
 2. **Save and Close** the project file.
 
@@ -99,24 +105,28 @@ Navigate to your test project folder and install the following NuGet packages us
    - Name the class `MongoDbFixture.cs` and click **Add**.
    - Implement the `MongoDbFixture` class as shown below:
 
-- `using Mongo2Go;`
-- `using MongoDB.Driver;`
-- `public class MongoDbFixture : IDisposable`
-- `{`
-- `public MongoDbRunner Runner { get; private set; }`
-- `public IMongoClient Client { get; private set; }`
-- `public IMongoDatabase Database { get; private set; }`
-- `public MongoDbFixture()`
-- `{`
-- `Runner = MongoDbRunner.Start();`
-- `Client = new MongoClient(Runner.ConnectionString);`
-- `Database = Client.GetDatabase("LabyrinthTestDb");`
-- `}`
-- `public void Dispose()`
-- `{`
-- `Runner.Dispose();`
-- `}`
-- `}`
+```csharp
+using Mongo2Go;
+using MongoDB.Driver;
+public class MongoDbFixture : IDisposable
+{
+    public MongoDbRunner Runner { get; private set; }
+    public IMongoClient Client { get; private set; }
+    public IMongoDatabase Database { get; private set; }
+
+    public MongoDbFixture()
+    {
+        Runner = MongoDbRunner.Start();
+        Client = new MongoClient(Runner.ConnectionString);
+        Database = Client.GetDatabase("LabyrinthTestDb");
+    }
+
+    public void Dispose()
+    {
+        Runner.Dispose();
+    }
+}
+```
 
 #### 5. Write a Sample Unit Test with Moq and Moq.AutoMock
 
