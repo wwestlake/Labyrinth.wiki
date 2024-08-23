@@ -24,7 +24,7 @@
 - [Technical Approach for Embedding a Script Management System in MUD Server Admin UI](Technical-Approach-for-Embedding-a-Script-Management-System-in-MUD-Server-Admin-UI)
 - [Technical Specification: Hybrid Room System](Technical-Specification%3A-Hybrid-Room-System)
 - [incorporating Monaco Editor into a MUD React App](incorporating-Monaco-Editor-into-a-MUD-React-App)
-
+- [Technical Specification for Setting Up a Testing Environment with .NET-8.0](Technical-Specification-for-Setting-Up-a-Testing-Environment-with-.NET-8.0)
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
 - [Item Types](Item-Types)
