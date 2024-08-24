@@ -26,7 +26,7 @@
 - [incorporating Monaco Editor into a MUD React App](incorporating-Monaco-Editor-into-a-MUD-React-App)
 - [Technical Specification for Setting Up a Testing Environment with .NET-8.0](Technical-Specification-for-Setting-Up-a-Testing-Environment-with-.NET-8.0)
 - [Design Specification: Hybrid Dungeon Generator for Multi-User Dungeons](Design-Specification-Hybrid-Dungeon-Generator-for-Multi‐User-Dungeons)
-
+- [Technical Specification: Room Template Parser in F%23 using FParsec](Technical-Specification-Room-Template-Parser-in-F%23-using-FParsec)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
