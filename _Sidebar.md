@@ -53,7 +53,7 @@
 - [Research Paper: Dungeon Generator for Multi User Dungeons](Research-Pape%3A-Dungeon-Generator-for-Multi‐User-Dungeons)
 - [Research Paper: Room Generation for Text Based MUDs](Research-Paper-Room-Generation-Using-Cardinal-Directions-and-Grid‐Based-Addressing-for-Text‐Based-MUDs)
 - [Research Paper: Dungeon Generation for Text Based MUDs Using Named Exits and Graph Based Connections](Research-Paper-Dungeon-Generation-for-Text‐Based-MUDs-Using-Named-Exits-and-Graph‐Based-Connections)
-
+- [Research Paper: MUD Room Templates](Research-Paper-MUD-Room-Templates)
 
 
 
