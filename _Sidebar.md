@@ -54,6 +54,7 @@
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
 - [Creating a Practical DSL in F#](Creating-a-Practical-DSL-in-F%23)
+- [Research Paper: Room Generation for Text Based MUDs](Research-Paper-Room-Generation-Using-Cardinal-Directions-and-Grid‐Based-Addressing-for-Text‐Based-MUDs)
 
 ### Chat Integration
 - [Chat Box Requirements for React App](Chat-Box-Requirements-for-React-App)
