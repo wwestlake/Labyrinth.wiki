@@ -47,7 +47,7 @@
 - [Concept Document for Storing Hierarchical Data in MongoDB](Concept-Document-for-Storing-Hierarchical-Data-in-MongoDB)
 - [Concept Document: Enhancing the Command Context System for a MUD](Concept-Document%3A-Enhancing-the-Command-Context-System-for-a-MUD)
 - [Research Paper Best Practices for Deploying a .NET 8 Core Web API and React Application using GitHub Actions and Azure](Research-Paper-Best-Practices-for-Deploying-a-.NET-8-Core-Web-API-and-React-Application-using-GitHub-Actions-and-Azure)
-- [Research Paper: Dungeon Generator for Multi User Dungeons](Research-Pape:-Dungeon-Generator-for-Multi‐User-Dungeons)
+- [Research Paper: Dungeon Generator for Multi User Dungeons](Research-Pape%3A-Dungeon-Generator-for-Multi‐User-Dungeons)
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
 - [Creating a Practical DSL in F#](Creating-a-Practical-DSL-in-F%23)
