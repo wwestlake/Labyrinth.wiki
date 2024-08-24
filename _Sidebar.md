@@ -46,6 +46,7 @@
 - [MudLang Concept Document](MudLang-Concept-Document)
 - [Concept Document for Storing Hierarchical Data in MongoDB](Concept-Document-for-Storing-Hierarchical-Data-in-MongoDB)
 - [Concept Document: Enhancing the Command Context System for a MUD](Concept-Document%3A-Enhancing-the-Command-Context-System-for-a-MUD)
+- [Research Paper Best Practices for Deploying a .NET 8 Core Web API and React Application using GitHub Actions and Azure](Research-Paper-Best-Practices-for-Deploying-a-.NET-8-Core-Web-API-and-React-Application-using-GitHub-Actions-and-Azure)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
