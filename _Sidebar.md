@@ -51,10 +51,11 @@
 - [Concept Document: Enhancing the Command Context System for a MUD](Concept-Document%3A-Enhancing-the-Command-Context-System-for-a-MUD)
 - [Research Paper Best Practices for Deploying a .NET 8 Core Web API and React Application using GitHub Actions and Azure](Research-Paper-Best-Practices-for-Deploying-a-.NET-8-Core-Web-API-and-React-Application-using-GitHub-Actions-and-Azure)
 - [Research Paper: Dungeon Generator for Multi User Dungeons](Research-Pape%3A-Dungeon-Generator-for-Multi‐User-Dungeons)
+- [Research Paper: Room Generation for Text Based MUDs](Research-Paper-Room-Generation-Using-Cardinal-Directions-and-Grid‐Based-Addressing-for-Text‐Based-MUDs)
+
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
 - [Creating a Practical DSL in F#](Creating-a-Practical-DSL-in-F%23)
-- [Research Paper: Room Generation for Text Based MUDs](Research-Paper-Room-Generation-Using-Cardinal-Directions-and-Grid‐Based-Addressing-for-Text‐Based-MUDs)
 
 ### Chat Integration
 - [Chat Box Requirements for React App](Chat-Box-Requirements-for-React-App)
