@@ -27,6 +27,7 @@
 - [Technical Specification for Setting Up a Testing Environment with .NET-8.0](Technical-Specification-for-Setting-Up-a-Testing-Environment-with-.NET-8.0)
 - [Design Specification: Hybrid Dungeon Generator for Multi-User Dungeons](Design-Specification-Hybrid-Dungeon-Generator-for-Multi‐User-Dungeons)
 - [Technical Specification: Room Template Parser in F%23 using FParsec](Technical-Specification-Room-Template-Parser-in-F%23-using-FParsec)
+- [Technical Specification: Quest System for a Text-Based MUD](Technical-Specification-Quest-System-for-a-Text‐Based-MUD)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
