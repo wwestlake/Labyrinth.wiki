@@ -56,7 +56,7 @@
 - [Research Paper: Dungeon Generation for Text Based MUDs Using Named Exits and Graph Based Connections](Research-Paper-Dungeon-Generation-for-Text‐Based-MUDs-Using-Named-Exits-and-Graph‐Based-Connections)
 - [Research Paper: MUD Room Templates](Research-Paper-MUD-Room-Templates)
 - [Research Paper Quests in MUDs (Multi‐User Dungeons)](Research-Paper-Quests-in-MUDs-(Multi‐User-Dungeons))
-
+- [Handling Item Instances in MUD Systems](Handling-Item-Instances-in-MUD-Systems)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
