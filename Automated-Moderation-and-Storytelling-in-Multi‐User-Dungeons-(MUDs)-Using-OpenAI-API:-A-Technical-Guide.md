@@ -37,7 +37,7 @@ public string GatherContext(GameState gameState, Player player)
     // Collect relevant information about the game state and player actions
     return $"Player: {player.Name}, Location: {gameState.CurrentLocation}, Recent Actions: {string.Join(", ", player.RecentActions)}";
 }
-2. AI Interaction Layer
+2. ##AI Interaction Layer##
 The AI interaction layer interfaces directly with the OpenAI API. This layer is responsible for sending player inputs and contextual information to the API and handling the responses. It comprises two primary components: Moderation API and Storytelling API.
 
 Moderation API Integration
@@ -45,8 +45,7 @@ The Moderation API is used to detect inappropriate behavior in player inputs. It
 
 Example Code for Moderation API Call:
 
-csharp
-Copy code
+```csharp
 public async Task<bool> CheckForInappropriateContent(string input)
 {
     var client = new HttpClient();
@@ -57,12 +56,14 @@ public async Task<bool> CheckForInappropriateContent(string input)
     var moderationResult = JsonConvert.DeserializeObject<ModerationResult>(jsonResponse);
     return moderationResult.Flagged; // Returns true if content is inappropriate
 }
-Storytelling API Integration
+```
+
+3. ##Storytelling API Integration##
 For storytelling, the OpenAI API can generate content based on the current game state and player actions. The API can produce adaptive narratives, dynamic dialogues, and new quest lines.
 
-Example Code for Storytelling API Call:
+## Example Code for Storytelling API Call:
 
-csharp
+```csharp
 Copy code
 public async Task<string> GenerateStoryContent(string context)
 {
@@ -80,12 +81,13 @@ public async Task<string> GenerateStoryContent(string context)
     var storyResult = JsonConvert.DeserializeObject<StoryResult>(jsonResponse);
     return storyResult.Text; // Returns the generated story content
 }
-3. Output Management Layer
+```
+3. ##Output Management Layer##
 The output management layer determines the appropriate actions based on AI feedback. This could involve issuing warnings or bans for inappropriate content or dynamically altering the game world in response to new narrative developments.
 
 Example Code for Output Management:
 
-csharp
+```csharp
 Copy code
 public void HandleModerationAction(bool isInappropriate, Player player)
 {
@@ -101,13 +103,13 @@ public void ApplyStoryChanges(string storyContent, GameState gameState)
     // Update the game state with new story content
     gameState.UpdateNarrative(storyContent);
 }
+```
 4. Logging and Monitoring Layer
 This layer ensures that all actions taken by the AI and system responses are logged for monitoring purposes. It helps in tracking the effectiveness of AI decisions and identifying areas for improvement.
 
 Example Code for Logging:
 
-csharp
-Copy code
+```csharp
 public void LogAIInteraction(string input, string response, bool actionTaken)
 {
     var logEntry = new LogEntry
@@ -120,18 +122,19 @@ public void LogAIInteraction(string input, string response, bool actionTaken)
     // Store log entry in database or file
     Logger.Store(logEntry);
 }
-Best Practices for Implementing AI in MUDs
+```
+## Best Practices for Implementing AI in MUDs
 Context Management: Ensure that the AI receives sufficient context to generate meaningful and coherent responses.
 Rate Limiting and Throttling: Use rate limiting to prevent excessive API calls, which could lead to performance issues or increased costs.
 Feedback Loop: Continuously monitor AI performance and gather player feedback to refine AI behavior and content generation.
 Fail-Safe Mechanisms: Implement fail-safe mechanisms to handle cases where the AI produces undesirable outputs or fails to generate a response.
-Conclusion
+## Conclusion
 Integrating the OpenAI API into MUDs for automated moderation and storytelling presents a powerful opportunity to enhance player experiences. By carefully designing the system architecture and following best practices, developers can create dynamic, engaging, and safe virtual environments. As AI technology evolves, its applications in MUDs will likely expand, offering even more sophisticated tools for automated narrative generation and player interaction management.
 
-Future Work
+##uture Work
 Future advancements could explore more advanced machine learning models to predict player behavior and preemptively manage moderation and storytelling elements. Additionally, integrating AI with other emerging technologies, such as AR/VR, could further revolutionize MUDs, making them more immersive and interactive.
 
-References
+## References
 OpenAI. (2024). OpenAI API Documentation. Retrieved from https://beta.openai.com/docs/
 Mauldin, M. L. (1994). ChatterBots, TinyMUDs, and the Turing Test: Entering the Loebner Prize Competition. Proceedings of the AAAI.
 Bartle, R. A. (2004). Designing Virtual Worlds. New Riders Publishing.
