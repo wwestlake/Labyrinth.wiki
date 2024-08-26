@@ -57,6 +57,8 @@
 - [Research Paper: MUD Room Templates](Research-Paper-MUD-Room-Templates)
 - [Research Paper Quests in MUDs (Multi‐User Dungeons)](Research-Paper-Quests-in-MUDs-(Multi‐User-Dungeons))
 - [Handling Item Instances in MUD Systems](Handling-Item-Instances-in-MUD-Systems)
+- [Integrating OpenAI API Platform to Enhance Multi User Dungeon (MUD) Environments with AI Capabilities](Integrating-OpenAI-API-Platform-to-Enhance-Multi‐User-Dungeon-(MUD)-Environments-with-AI-Capabilities)
+
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
