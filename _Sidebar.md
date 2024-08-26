@@ -28,6 +28,7 @@
 - [Design Specification: Hybrid Dungeon Generator for Multi-User Dungeons](Design-Specification-Hybrid-Dungeon-Generator-for-Multi‐User-Dungeons)
 - [Technical Specification: Room Template Parser in F%23 using FParsec](Technical-Specification-Room-Template-Parser-in-F%23-using-FParsec)
 - [Technical Specification: Quest System for a Text-Based MUD](Technical-Specification-Quest-System-for-a-Text‐Based-MUD)
+-[Automated Moderation and Storytelling in Multi User Dungeons (MUDs) Using OpenAI API: A Technical Guide](Automated-Moderation-and-Storytelling-in-Multi‐User-Dungeons-(MUDs)-Using-OpenAI-API%3A-A-Technical-Guide)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
