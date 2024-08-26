@@ -37,6 +37,8 @@ public string GatherContext(GameState gameState, Player player)
     // Collect relevant information about the game state and player actions
     return $"Player: {player.Name}, Location: {gameState.CurrentLocation}, Recent Actions: {string.Join(", ", player.RecentActions)}";
 }
+```
+
 2. ##AI Interaction Layer##
 The AI interaction layer interfaces directly with the OpenAI API. This layer is responsible for sending player inputs and contextual information to the API and handling the responses. It comprises two primary components: Moderation API and Storytelling API.
 
