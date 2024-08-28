@@ -132,3 +132,22 @@ Based on the comparative analysis, the choice of technology for building the **P
 - **Ruby on Rails with Heroku** is best for rapid development and deployment, particularly for startups or small teams focused on speed to market.
 
 Selecting the right tech stack involves considering not only the technical requirements but also the team’s familiarity with the technologies, the cost implications, and the long-term maintenance of the system. Each stack has its strengths, and the optimal choice will align with the specific goals and constraints of the project.
+
+### References
+
+1. Microsoft Azure Documentation - [Azure Communication Services Overview](https://docs.microsoft.com/en-us/azure/communication-services/)
+2. AWS Documentation - [AWS Lambda and Serverless Computing](https://aws.amazon.com/lambda/)
+3. Google Cloud Documentation - [Google Cloud Functions](https://cloud.google.com/functions)
+4. .NET Core Documentation - [.NET Core Guide](https://docs.microsoft.com/en-us/dotnet/core/)
+5. Node.js Documentation - [Node.js Guide](https://nodejs.org/en/docs/)
+6. Python Documentation - [Python Official Documentation](https://docs.python.org/3/)
+7. Java Documentation - [Java Platform, Standard Edition Documentation](https://docs.oracle.com/en/java/)
+8. Kubernetes Documentation - [Kubernetes Documentation](https://kubernetes.io/docs/)
+9. Heroku Documentation - [Getting Started on Heroku with Ruby](https://devcenter.heroku.com/articles/getting-started-with-ruby)
+10. AWS Pricing - [AWS Lambda Pricing](https://aws.amazon.com/lambda/pricing/)
+11. Azure Pricing - [Azure Communication Services Pricing](https://azure.microsoft.com/en-us/pricing/details/communication-services/)
+12. Google Cloud Pricing - [Google Cloud Functions Pricing](https://cloud.google.com/functions/pricing)
+13. Ruby on Rails Guides - [Ruby on Rails Official Guides](https://guides.rubyonrails.org/)
+14. AWS Cost Management - [AWS Pricing Calculator](https://calculator.aws/#/)
+15. Azure Cost Management - [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
+
