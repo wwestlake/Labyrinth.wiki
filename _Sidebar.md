@@ -81,5 +81,5 @@
 - [Trade offs Between F# Native DSLs and Using FParsec](Trade‐offs-Between-F%23-Native-DSLs-and-Using-FParsec)
 - [Trade Study: MudLang vs. F%23 Embedded with the Roslyn Compiler](Trade-Study%3A-MudLang-vs.-F%23-Embedded-with-the-Roslyn-Compiler)
 - [Trade Study: Room Template Parsers for Text Based MUDs](Trade-Study-Room-Template-Parsers-for-Text‐Based-MUDs)
-
+- [Trade Study: Evaluating Technologies for Building a ProcessEngine](Trade-Study-Evaluating-Technologies-for-Building-a-ProcessEngine)
 
