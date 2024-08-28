@@ -31,6 +31,7 @@
 - [Automated Moderation and Storytelling in Multi-User Dungeons (MUDs) Using OpenAI API: A Technical Guide](Automated-Moderation-and-Storytelling-in-Multi‐User-Dungeons-(MUDs)-Using-OpenAI-API%3A-A-Technical-Guide)
 - [Defining a Process Tracking System for Multi-Step Interactions](Defining-a-Process-Tracking-System-for-Multi‐Step-Interactions)
 - [Utilizing Azure Communication Services for Email and SMS](Utilizing-Azure-Communication-Services-for-Email-and-SMS)
+- [Technical Specification for ProcessEngine](Technical-Specification-for-ProcessEngine)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
