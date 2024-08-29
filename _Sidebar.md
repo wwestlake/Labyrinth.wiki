@@ -5,6 +5,9 @@
 ### Home
 - [Home](Home)
 
+### Data Requirements
+- [Detailed Report on API Endpoints for Game UI Development](Detailed-Report-on-API-Endpoints-for-Game-UI-Development)
+
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
 - [Character Architecture for Labyrinth MUD](Character-Architecture-for-Labyrinth-MUD)
