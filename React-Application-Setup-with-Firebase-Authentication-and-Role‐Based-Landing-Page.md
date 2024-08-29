@@ -59,17 +59,17 @@ Before implementing Firebase authentication, set up Firebase for your project:
 - Use React Router to define routes for Player, Moderator, and Staff sections.
   - Create top-level components for each section (Player.js, Moderator.js, Staff.js).
   - Implement role-based redirection logic after login:
-  - Check user role using Firebase authentication context or custom claims.
-  - Redirect users to the appropriate section based on their role.
+    - Check user role using Firebase authentication context or custom claims.
+    - Redirect users to the appropriate section based on their role.
 4. Design and Styling
 - Dark Dungeon Theme:
--- Use CSS, SCSS, or a CSS-in-JS solution to create a dark, immersive dungeon theme.
--- Incorporate colors like dark greys, blacks, and deep purples. Use textures like stone or wood for a dungeon feel.
--- Leave placeholders for images and graphics to be added later.
+  - Use CSS, SCSS, or a CSS-in-JS solution to create a dark, immersive dungeon theme.
+  - Incorporate colors like dark greys, blacks, and deep purples. Use textures like stone or wood for a dungeon feel.
+  - Leave placeholders for images and graphics to be added later.
 5. Test and Deploy
 - Test the Application:
--- Test each user role to ensure proper routing and access control.
--- Verify authentication works seamlessly and securely.
--- Deploy: Deploy the application using a service like Netlify, Vercel, or Firebase Hosting.
+  - Test each user role to ensure proper routing and access control.
+  - Verify authentication works seamlessly and securely.
+- Deploy: Deploy the application using a service like Netlify, Vercel, or Firebase Hosting.
 ## Conclusion
 This setup will provide a robust foundation for the Labyrinth UI application, leveraging Firebase for secure authentication and React Router for role-based navigation. The dark, thematic design will create an immersive experience for users, and the modular approach will allow for easy expansion and maintenance. 
