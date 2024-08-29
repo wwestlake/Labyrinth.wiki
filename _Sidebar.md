@@ -7,6 +7,7 @@
 
 ### Data Requirements
 - [Detailed Report on API Endpoints for Game UI Development](Detailed-Report-on-API-Endpoints-for-Game-UI-Development)
+- [API Handling in React: Best Practices](API-Handling-in-React-Best-Practices)
 
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
