@@ -57,10 +57,10 @@ Before implementing Firebase authentication, set up Firebase for your project:
 3. ## Implement Role-Based Routing
 ##Set Up Routing in React:
 - Use React Router to define routes for Player, Moderator, and Staff sections.
--- Create top-level components for each section (Player.js, Moderator.js, Staff.js).
--- Implement role-based redirection logic after login:
--- Check user role using Firebase authentication context or custom claims.
--- Redirect users to the appropriate section based on their role.
+  - Create top-level components for each section (Player.js, Moderator.js, Staff.js).
+  - Implement role-based redirection logic after login:
+  - Check user role using Firebase authentication context or custom claims.
+  - Redirect users to the appropriate section based on their role.
 4. Design and Styling
 - Dark Dungeon Theme:
 -- Use CSS, SCSS, or a CSS-in-JS solution to create a dark, immersive dungeon theme.
