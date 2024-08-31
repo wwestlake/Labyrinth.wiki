@@ -38,6 +38,8 @@
 - [Technical Specification for ProcessEngine](Technical-Specification-for-ProcessEngine)
 - [Designing a Domain Specific Language for Process Control](Designing-a-Domain‐Specific-Language-for-Process-Control)
 - [Technical Specification for Dynamic MUD Storylines](Technical-Specification-for-Dynamic-MUD-Storylines)
+- [Technical Specification: Player Entity for Labyrinth MUD](Technical-Specification%3A-Player-Entity-for-Labyrinth-MUD)
+
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
