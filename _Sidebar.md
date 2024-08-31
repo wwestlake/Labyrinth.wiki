@@ -74,7 +74,7 @@
 - [Research Paper: Examples of MUD Storylines in the Wild](Research-Paper-Examples-of-MUD-Storylines-in-the-Wild)
 - [Research Paper: Quest Management in Multi=User Dungeons](Research-Paper-Quest-Management-in-Multi‐User-Dungeons)
 - [Managing Player and User Accounts in MUDs: A Framework for Labyrinth](Managing-Player-and-User-Accounts-in-MUDs%3A-A-Framework-for-Labyrinth)
--[]()
+- [Combat Systems in Multi-User Dungeons (MUDs)](Combat-Systems-in-Multi‐User-Dungeons-(MUDs))
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
