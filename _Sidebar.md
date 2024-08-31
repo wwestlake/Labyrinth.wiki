@@ -68,7 +68,7 @@
 - [Research Paper Quests in MUDs (Multi‐User Dungeons)](Research-Paper-Quests-in-MUDs-(Multi‐User-Dungeons))
 - [Handling Item Instances in MUD Systems](Handling-Item-Instances-in-MUD-Systems)
 - [Integrating OpenAI API Platform to Enhance Multi User Dungeon (MUD) Environments with AI Capabilities](Integrating-OpenAI-API-Platform-to-Enhance-Multi‐User-Dungeon-(MUD)-Environments-with-AI-Capabilities)
-
+- [Research Paper: Structuring and Storing MUD Storylines in MongoDB](Research-Paper-Structuring-and-Storing-MUD-Storylines-in-MongoDB)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
