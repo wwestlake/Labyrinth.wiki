@@ -17,6 +17,8 @@
 - [Event Driven Architecture for MUD Server with Scripting and SignalR Integration](Event‐Driven-Architecture-for-MUD-Server-with-Scripting-and-SignalR-Integration)
 - [MUD Hybrid Room System Architecture](MUD-Hybrid-Room-System-Architecture)
 - [Architecture for Compiling and Executing C# Code within a MUD Server](Architecture-for-Compiling-and-Executing-C%23-Code-within-a-MUD-Server)
+- [Concept Proposal: Dual-Mode Operation for React Web App](Concept-Proposal%3A-Dual-Mode-Operation-for-React-Web-App)
+
 
 ### Design Documents
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
