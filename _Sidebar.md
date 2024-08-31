@@ -69,6 +69,8 @@
 - [Handling Item Instances in MUD Systems](Handling-Item-Instances-in-MUD-Systems)
 - [Integrating OpenAI API Platform to Enhance Multi User Dungeon (MUD) Environments with AI Capabilities](Integrating-OpenAI-API-Platform-to-Enhance-Multi‐User-Dungeon-(MUD)-Environments-with-AI-Capabilities)
 - [Research Paper: Structuring and Storing MUD Storylines in MongoDB](Research-Paper-Structuring-and-Storing-MUD-Storylines-in-MongoDB)
+- [Research Paper: Examples of MUD Storylines in the Wild](Research-Paper-Examples-of-MUD-Storylines-in-the-Wild)
+
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
