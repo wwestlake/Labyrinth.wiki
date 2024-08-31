@@ -1,147 +1,116 @@
-# Technical Specification: Player Entity for Labyrinth MUD
+### Technical Specification: Managing Player and Character Entities in a MUD
 
-## Overview
+#### Overview
 
-In the Labyrinth MUD, a "Player" represents the active interaction of a User controlling a Character within the game. The Player entity is central to managing in-game actions, storing the state of both the User and their Character, and ensuring a seamless gameplay experience. To optimize the Player entity for MongoDB and align it with the existing architecture, we propose a flattened data structure that merges essential Character properties directly into the Player entity. This approach reduces redundancy and simplifies data retrieval and manipulation while maintaining separate Character entities for long-term persistence and management.
+This technical specification outlines the architecture and data management strategy for handling `Player` and `Character` entities in a MUD (Multi-User Dungeon) game. The proposed model distinguishes between the `Character` entity as a static template and the `Player` entity as a dynamic, mutable record that tracks the gameplay state for a specific user-character combination.
 
-## Objectives
+#### Key Entities
 
-1. **Merge Key Character Data into Player Entity**: Flatten key properties from the Character entity into the Player entity to streamline real-time operations.
-2. **Maintain Separate Character Entity**: Retain the Character entity in MongoDB to store long-term character data, enabling persistence and management of multiple characters per user.
-3. **Centralize Player Data**: Use the Player entity to track a user’s current character, location, game state, inventory, and other attributes, enabling efficient real-time updates and state management.
-4. **Facilitate Role-Based Access Control (RBAC)**: Ensure Player entities support role-based controls for users, distinguishing between Players, Moderators, and Admins.
+1. **Character Entity**:
+   - Acts as a template or reference point.
+   - Stores immutable or rarely changing attributes of a character, such as:
+     - **Character Class** (e.g., Warrior, Mage)
+     - **Race** (e.g., Elf, Human)
+     - **Base Stats** (e.g., Strength, Dexterity)
+     - **Permanent Attributes** (e.g., special skills or abilities)
+   - Represents the character's initial state upon creation and can be used for resetting the game or starting new sessions.
 
-## Proposed Player Entity Structure
+2. **Player Entity**:
+   - Represents the active, mutable state of a character being played by a specific user.
+   - Identified by a combination of `UserId` and `CharacterId`.
+   - Stores dynamic gameplay data, including:
+     - **Current Room ID**: Where the player is currently located.
+     - **Health, Mana, and Other Stats**: Current values that fluctuate during gameplay.
+     - **Experience Points**: Tracks experience and level progression.
+     - **Inventory and Equipment**: Lists current items and gear.
+     - **Quest Progress**: Active, completed, and failed quests.
+     - **Status Effects**: Temporary buffs, debuffs, and conditions.
+     - **IsOnline**: Indicates if the player is currently in-game.
 
-### Required Fields
-
-1. **_id** (ObjectId)
-   - The unique identifier for the Player entity in MongoDB.
-
-2. **UserId** (String)
-   - A reference to the UserAccount entity that represents the real-world individual.
-   - This field serves as a foreign key linking to the UserAccount collection.
-
-3. **CharacterId** (String)
-   - A reference to the Character entity that the player is actively controlling.
-   - This field serves as a foreign key linking to the Character collection.
-
-4. **Name** (String)
-   - The name of the active Character the player is controlling.
-   - Pulled directly from the Character entity for immediate access.
-
-5. **CharacterClass** (Enum)
-   - The class of the active Character (e.g., Warrior, Mage).
-   - Used for gameplay mechanics and abilities.
-
-6. **Race** (Enum)
-   - The race of the Character (e.g., Human, Elf).
-   - Affects gameplay statistics and interactions.
-
-7. **Level** (Integer)
-   - The current level of the Character.
-   - Influences game mechanics such as available skills, abilities, and in-game areas.
-
-8. **ExperiencePoints** (Integer)
-   - Total experience points accumulated by the Character.
-   - Determines level progression.
-
-9. **CurrentRoomId** (String)
-   - The ID of the Room the player is currently located in.
-   - Links to the Room collection to identify the player's location within the game world.
-
-10. **IsOnline** (Boolean)
-    - A flag indicating whether the player is currently online.
-
-### Optional Fields
-
-11. **Inventory** (Array of Objects)
-    - An array containing items the player currently possesses.
-    - Each item object includes fields such as `ItemId`, `quantity`, and `condition`.
-
-12. **ActiveQuests** (Array of Objects)
-    - An array tracking quests that the player is currently engaged in.
-    - Each quest object may contain `QuestId`, `currentObjective`, `objectivesCompleted`, and `isComplete`.
-
-13. **Health** (Stat)
-    - Represents the player’s current health points, integrating character stats directly into the player entity for immediate access.
-
-14. **Mana** (Stat)
-    - Represents the player’s current mana points.
-
-15. **Stamina** (Integer)
-    - Represents the player’s current stamina.
-
-16. **Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma, Luck** (Stat)
-    - Various stats pulled from the Character entity and stored for quick access and modifications during gameplay.
-
-17. **StatusEffects** (Array of Objects)
-    - An array of status effects currently impacting the player.
-    - Each object may contain details like `type`, `duration`, `source`, and `remainingTime`.
-
-18. **Settings** (Object)
-    - Stores various settings specific to the player’s experience, such as chat preferences, UI themes, or control configurations.
-
-19. **FriendsList** (Array of Strings)
-    - An array of `UserId`s representing friends of the player.
-    - Facilitates social interaction within the game.
-
-20. **Warnings** (Array of Strings)
-    - An array containing warnings or infractions the player has received from moderators.
-    - Used for player behavior tracking and management.
-
-21. **BanStatus** (Boolean)
-    - Indicates whether the player is currently banned from the game.
-    - Used to manage player access.
-
-22. **LastActive** (Date)
-    - Timestamp of the last time the player was active.
-    - Useful for tracking player engagement.
-
-### Player Entity Example Document
+#### Data Model
+**Character Document** (Stored in the `Characters` collection):
 
 ```json
 {
-  "_id": "60d5ec49f30d973a4b8b4567",
-  "UserId": "60d5ec49f30d973a4b8b1234",
-  "CharacterId": "60d5ec49f30d973a4b8b7890",
-  "Name": "Arthas",
-  "CharacterClass": "Warrior",
-  "Race": "Human",
-  "Level": 10,
-  "ExperiencePoints": 15000,
-  "CurrentRoomId": "lobby-room-001",
-  "IsOnline": true,
-  "Inventory": [
-    { "ItemId": "item-001", "quantity": 2, "condition": "good" },
-    { "ItemId": "item-002", "quantity": 1, "condition": "poor" }
-  ],
-  "ActiveQuests": [
-    { "QuestId": "quest-123", "currentObjective": "find-the-key", "objectivesCompleted": 2, "isComplete": false }
-  ],
-  "Health": { "BaseValue": 100, "BuffValue": 0, "DebuffValue": 0 },
-  "Mana": { "BaseValue": 50, "BuffValue": 10, "DebuffValue": 0 },
-  "Stamina": 75,
-  "Strength": { "BaseValue": 20, "BuffValue": 0, "DebuffValue": 0 },
-  "Dexterity": { "BaseValue": 15, "BuffValue": 5, "DebuffValue": 0 },
-  "Constitution": { "BaseValue": 18, "BuffValue": 2, "DebuffValue": 0 },
-  "Intelligence": { "BaseValue": 10, "BuffValue": 0, "DebuffValue": 0 },
-  "Wisdom": { "BaseValue": 12, "BuffValue": 0, "DebuffValue": 0 },
-  "Charisma": { "BaseValue": 14, "BuffValue": 0, "DebuffValue": 0 },
-  "Luck": { "BaseValue": 5, "BuffValue": 0, "DebuffValue": 0 },
-  "StatusEffects": [
-    { "type": "poison", "duration": 300, "source": "enemy-spider", "remainingTime": 180 }
-  ],
-  "Settings": { "darkMode": true, "sendOnEnter": false },
-  "FriendsList": ["60d5ec49f30d973a4b8b5678", "60d5ec49f30d973a4b8b6789"],
-  "Warnings": ["language violation", "spam"],
-  "BanStatus": false,
-  "LastActive": "2024-08-30T12:34:56Z"
+  "_id": "CharacterId123",
+  "Owner": "UserId456",
+  "CharacterClass": "Mage",
+  "Name": "Merlin",
+  "Description": "A wise mage.",
+  "Race": "Elf",
+  "Level": 1,
+  "BaseStats": {
+    "Strength": 10,
+    "Dexterity": 15,
+    "Intelligence": 20,
+    "Constitution": 12
+  },
+  "Abilities": ["Fireball", "Teleport"],
+  "BaseEquipment": ["Staff", "Robe"],
+  // Other static attributes...
 }
 ```
 
-## **Conclusion**
-By flattening key Character attributes into the Player entity, we streamline the real-time gameplay experience and simplify data retrieval and manipulation. This approach allows for efficient state management and enhances gameplay by ensuring that essential player data is readily available. The Player entity serves as a dynamic record that evolves with the player's actions, while the Character entity remains a stable, persistent store of the player's characters and their development over time. This dual-entity structure balances the need for quick access to active player data with the long-term persistence of character development, accommodating both real-time gameplay needs and comprehensive game management.
+**Player Document** (Stored in the `Players` collection):
 
+```json
+{
+  "_id": "PlayerId789",
+  "UserId": "UserId456",
+  "CharacterId": "CharacterId123",
+  "Name": "Merlin",
+  "CharacterClass": "Mage",
+  "Race": "Elf",
+  "Level": 1,
+  "CurrentRoomId": "RoomId001",
+  "Health": 80,
+  "Mana": 50,
+  "ExperiencePoints": 1200,
+  "Inventory": ["Potion", "Magic Scroll"],
+  "ActiveQuests": ["QuestId001", "QuestId002"],
+  "CompletedQuests": ["QuestId003"],
+  "FailedQuests": [],
+  "IsOnline": true,
+  "StatusEffects": ["Blessing", "Curse"],
+  // Other dynamic attributes...
+}
 
+```
 
+#### Processes
+
+1. **Creating a New Character and Entering the Game**:
+   - **Step 1**: User creates a new character. A `Character` document is created in the `Characters` collection.
+   - **Step 2**: A new `Player` document is created in the `Players` collection. This document references the `CharacterId` and initializes other fields like `CurrentRoomId`, `Health`, etc.
+   - **Step 3**: The game session is initialized using the `Player` document, and the player enters the game world.
+
+2. **Selecting an Existing Character**:
+   - **Step 1**: User selects an existing character. The game fetches the corresponding `Character` and `Player` documents.
+   - **Step 2**: The `Player` document is updated with any relevant session-specific data (if necessary).
+   - **Step 3**: The player enters the game, and the game state is initialized from the `Player` document.
+
+3. **Switching Characters During Play**:
+   - **Step 1**: User decides to switch characters. The game saves the current state of the active `Player` document.
+   - **Step 2**: The game fetches the new `Character` and `Player` documents.
+   - **Step 3**: If a `Player` document does not exist for the new character, a new one is created using the `Character` template.
+   - **Step 4**: The game session is transitioned to the new character's state based on the `Player` document.
+
+#### Benefits of the Proposed Model
+
+1. **Separation of Concerns**:
+   - By distinguishing between `Character` and `Player` entities, the model allows for clearer management of game state versus character templates. The immutable `Character` template remains unaffected by gameplay, while the `Player` document captures all in-game changes.
+
+2. **Flexibility in Gameplay Management**:
+   - Players can have multiple `Player` records tied to different characters or sessions, allowing for complex game mechanics such as permadeath, different gameplay modes, or simultaneous multi-character play.
+
+3. **Efficient Data Management**:
+   - Using multiple `Player` documents reduces the need to constantly update the `Character` document, keeping it as a clean reference. It also minimizes data conflicts when switching between characters or managing multiple sessions.
+
+4. **Enhanced Game Features and Flexibility**:
+   - The proposed model supports various advanced game features, such as detailed tracking of quest progress, room states, and dynamic game interactions.
+
+#### Conclusion
+
+Adopting this model provides a robust framework for managing player and character data in a MUD game, aligning with best practices observed in other MUDs and RPGs. It allows for dynamic gameplay while maintaining the integrity and flexibility of the underlying data model.
+
+By treating `Character` documents as templates and `Player` documents as mutable states, the game can efficiently manage multiple characters, dynamic game sessions, and complex gameplay features. This approach ensures both scalability and ease of management for future game expansions and modifications.
