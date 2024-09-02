@@ -18,7 +18,7 @@
 - [MUD Hybrid Room System Architecture](MUD-Hybrid-Room-System-Architecture)
 - [Architecture for Compiling and Executing C# Code within a MUD Server](Architecture-for-Compiling-and-Executing-C%23-Code-within-a-MUD-Server)
 - [Concept Proposal: Dual-Mode Operation for React Web App](Concept-Proposal%3A-Dual-Mode-Operation-for-React-Web-App)
-
+- [LabLang Language Specification](LabLang-Language-Specification)
 
 ### Design Documents
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
