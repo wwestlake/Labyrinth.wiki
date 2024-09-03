@@ -9,6 +9,10 @@
 - [Detailed Report on API Endpoints for Game UI Development](Detailed-Report-on-API-Endpoints-for-Game-UI-Development)
 - [API Handling in React: Best Practices](API-Handling-in-React-Best-Practices)
 
+### AI Research
+- [Enhancing MUD Games with OpenAI API: A Conceptual Exploration](Enhancing-MUD-Games-with-OpenAI-API%3A-A-Conceptual-Exploration)
+
+
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
 - [Character Architecture for Labyrinth MUD](Character-Architecture-for-Labyrinth-MUD)
