@@ -12,6 +12,8 @@
 ### AI Research
 - [Enhancing MUD Games with OpenAI API: A Conceptual Exploration](Enhancing-MUD-Games-with-OpenAI-API%3A-A-Conceptual-Exploration)
 - [Enhancing MUD Games with AI Powered BuilderBots: Beyond GPTs](Enhancing-MUD-Games-with-AI‐Powered-BuilderBots%3A-Beyond-GPTs)
+- [Implementing Supervisory Agents in MUD Games: Strategies and Technologies](Implementing-Supervisory-Agents-in-MUD-Games%3A-Strategies-and-Technologies)
+
 
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
