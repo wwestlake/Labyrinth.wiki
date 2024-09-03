@@ -14,6 +14,7 @@
 - [Enhancing MUD Games with AI Powered BuilderBots: Beyond GPTs](Enhancing-MUD-Games-with-AI‐Powered-BuilderBots%3A-Beyond-GPTs)
 - [Implementing Supervisory Agents in MUD Games: Strategies and Technologies](Implementing-Supervisory-Agents-in-MUD-Games%3A-Strategies-and-Technologies)
 - [AI Communication-Strategies for MUD Games: Real-Time and Inter‐Agent Messaging](AI-Communication-Strategies-for-MUD-Games%3A-Real‐Time-and-Inter‐Agent-Messaging)
+- [Using Akka.NET for AI Communication in MUD Games: A Detailed Analysis](Using-Akka.NET-for-AI-Communication-in-MUD-Games%3A-A-Detailed-Analysis)
 
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
