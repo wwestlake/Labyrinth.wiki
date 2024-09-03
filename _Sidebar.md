@@ -16,6 +16,9 @@
 - [AI Communication-Strategies for MUD Games: Real-Time and Inter‐Agent Messaging](AI-Communication-Strategies-for-MUD-Games%3A-Real‐Time-and-Inter‐Agent-Messaging)
 - [Using Akka.NET for AI Communication in MUD Games: A Detailed Analysis](Using-Akka.NET-for-AI-Communication-in-MUD-Games%3A-A-Detailed-Analysis)
 
+### AI and Communication Technology
+- [MUD Game Actor Architecture with Akka.NET](MUD-Game-Actor-Architecture-with-Akka.NET)
+
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
 - [Character Architecture for Labyrinth MUD](Character-Architecture-for-Labyrinth-MUD)
