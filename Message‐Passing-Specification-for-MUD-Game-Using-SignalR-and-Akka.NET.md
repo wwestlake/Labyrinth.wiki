@@ -19,6 +19,25 @@ All messages, whether originating from players, actors, or administrators, will 
 7. **Payload**: The actual content of the message, serialized according to the PayloadType.
 8. **Metadata**: Optional metadata for additional context or instructions (e.g., priority, retries, tags).
 
+```json
+{
+  "MessageId": "string",         // A unique identifier for the message
+  "Timestamp": "string",         // The UTC time when the message was created, formatted as ISO 8601
+  "Source": "string",            // The origin of the message (e.g., "Player", "NPCActor", "System", "Admin")
+  "Destination": "string",       // The intended recipient(s) of the message (e.g., "PlayerId", "NPCActorId", "Broadcast")
+  "MessageType": "string",       // The type of message (e.g., "Command", "Response", "Notification", "AdminCommand")
+  "PayloadType": "string",       // The format of the payload contained in the message (e.g., "Text", "JSON", "Binary")
+  "Payload": "string",           // The actual content of the message, serialized according to the PayloadType
+  "Metadata": {                  // Optional metadata for additional context or instructions
+    "priority": "string",        // Example: "High", "Medium", "Low"
+    "retries": "number",         // Number of retries allowed for this message if delivery fails
+    "tags": ["string"]           // Additional tags or labels for the message (e.g., ["urgent", "combat"])
+  }
+}
+
+```
+
+
 ## Message Types
 
 ### 1. Player-to-Actor Messages
