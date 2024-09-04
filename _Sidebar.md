@@ -18,6 +18,7 @@
 
 ### AI and Communication Technology
 - [MUD Game Actor Architecture with Akka.NET](MUD-Game-Actor-Architecture-with-Akka.NET)
+- [Bridging SignalR and Akka.NET in a MUD Game:-A-Technical Overview](Bridging-SignalR-and-Akka.NET-in-a-MUD-Game%3A-A-Technical-Overview)
 
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
