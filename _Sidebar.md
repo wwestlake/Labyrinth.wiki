@@ -91,6 +91,7 @@
 - [Research Paper: Quest Management in Multi=User Dungeons](Research-Paper-Quest-Management-in-Multi‐User-Dungeons)
 - [Managing Player and User Accounts in MUDs: A Framework for Labyrinth](Managing-Player-and-User-Accounts-in-MUDs%3A-A-Framework-for-Labyrinth)
 - [Combat Systems in Multi-User Dungeons (MUDs)](Combat-Systems-in-Multi‐User-Dungeons-(MUDs))
+- [Research Paper: Designing a Language for MUD Game Development with Functionality for Variables, Functions, and Commands](Research-Paper%3A-Designing-a-Language-for-MUD-Game-Development-with-Functionality-for-Variables,-Functions,-and-Commands)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
