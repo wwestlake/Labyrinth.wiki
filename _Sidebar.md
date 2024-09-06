@@ -6,7 +6,7 @@
 - [Home](Home)
 
 ### Getting Started Guides
-- [Getting-Started-with-ANTLR-for-.NET-8:-A-Step‐by‐Step-Guide-for-Beginners](Getting-Started-with-ANTLR-for-.NET-8:-A-Step‐by‐Step-Guide-for-Beginners)
+- [Getting-Started-with-ANTLR-for-.NET-8:-A-Step‐by‐Step-Guide-for-Beginners](Getting-Started-with-ANTLR-for-.NET-8%3A-A-Step‐by‐Step-Guide-for-Beginners)
 
 ### Data Requirements
 - [Detailed Report on API Endpoints for Game UI Development](Detailed-Report-on-API-Endpoints-for-Game-UI-Development)
