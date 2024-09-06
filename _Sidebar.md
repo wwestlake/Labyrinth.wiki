@@ -56,6 +56,8 @@
 - [Technical Specification for Dynamic MUD Storylines](Technical-Specification-for-Dynamic-MUD-Storylines)
 - [Technical Specification: Player Entity for Labyrinth MUD](Technical-Specification%3A-Player-Entity-for-Labyrinth-MUD)
 - [Crafting in MUDs: A Comprehensive Overview](Crafting-in-MUDs%3A-A-Comprehensive-Overview)
+- [Technical Note: Combining Python Scripting with MUD Specific Commands for a Game Environment](Technical-Note%3A-Combining-Python-Scripting-with-MUD‐Specific-Commands-for-a-Game-Environment)
+
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
