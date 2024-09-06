@@ -58,6 +58,7 @@
 - [Crafting in MUDs: A Comprehensive Overview](Crafting-in-MUDs%3A-A-Comprehensive-Overview)
 - [Technical Note: Combining Python Scripting with MUD Specific Commands for a Game Environment](Technical-Note%3A-Combining-Python-Scripting-with-MUD‐Specific-Commands-for-a-Game-Environment)
 - [Technical Note: Transforming Our MUD Language into a LALR and Turing-Complete Language](Technical-Note%3A-Transforming-Our-MUD-Language-into-a-LALR-and-Turing-Complete-Language)
+- [Technical-Note:-Trade‐Offs-Between-ANTLR,-Yacc-Bison,-FParsec,-and-Flex-Bison-with-LLVM-for-.NET-8-Integration](Technical-Note%3A-Trade‐Offs-Between-ANTLR,-Yacc-Bison,-FParsec,-and-Flex-Bison-with-LLVM-for-.NET-8-Integration)
 
 ### Game Setup and Flow
 - [Labyrinth Game Setup and Initial Player Flow](Labyrinth-Game-Setup-and-Initial-Player-Flow)
