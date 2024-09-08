@@ -100,7 +100,7 @@
 - [Research Paper: Designing a Language for MUD Game Development with Functionality for Variables, Functions, and Commands](Research-Paper%3A-Designing-a-Language-for-MUD-Game-Development-with-Functionality-for-Variables,-Functions,-and-Commands)
 - [Research Paper: Modularizing a Domain Specific Language (DSL) for MUD Game Development with Dynamic Integration](Research-Paper%3A-Modularizing-a-Domain‐Specific-Language-(DSL)-for-MUD-Game-Development-with-Dynamic-Integration)
 - [Research Paper: Using IronPython as an Embedded Scripting Language for MUD Game Development](Research-Paper%3A-Using-IronPython-as-an-Embedded-Scripting-Language-for-MUD-Game-Development)
-
+- [Research Paper: Designing a Syntactically Elegant and Functional Language for a MUD Game](Research-Paper%3A-Designing-a-Syntactically-Elegant-and-Functional-Language-for-a-MUD-Game)
 
 ### Programming and Automation
 - [MUD Command Language](MUD-Command-Language)
