@@ -36,7 +36,7 @@
 - [Architecture for Compiling and Executing C# Code within a MUD Server](Architecture-for-Compiling-and-Executing-C%23-Code-within-a-MUD-Server)
 - [Concept Proposal: Dual-Mode Operation for React Web App](Concept-Proposal%3A-Dual-Mode-Operation-for-React-Web-App)
 - [LabLang Language Specification](LabLang-Language-Specification)
-- [Designing-a-Plugin-Architecture-for-Multi‐User-Dungeon-(MUD)-Systems:-Principles,-Approaches,-and-Best-Practices](Designing-a-Plugin-Architecture-for-Multi‐User-Dungeon-(MUD)-Systems:-Principles,-Approaches,-and-Best-Practices)
+- [Designing-a-Plugin-Architecture-for-Multi‐User-Dungeon-(MUD)-Systems:-Principles,-Approaches,-and-Best-Practices](Designing-a-Plugin-Architecture-for-Multi‐User-Dungeon-(MUD)-Systems%3A-Principles,-Approaches,-and-Best-Practices)
 
 ### Design Documents
 - [Character Actions and Associated Stats](Character-Actions-and-Associated-Stats)
