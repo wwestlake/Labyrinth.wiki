@@ -13,7 +13,7 @@ POST /api/plugin/codeStores
 ```
 
 **F# Sample JSON Body**:
-```fsharp
+```json
 {
   "name": "Sample Plugin Code Store",
   "description": "This is the source code for Sample Plugin.",
@@ -30,7 +30,7 @@ POST /api/plugin/codeStores
 ```
 
 **C# Sample JSON Body**:
-```csharp
+```json
 {
   "name": "Sample Plugin Code Store",
   "description": "This is the source code for Sample Plugin.",
