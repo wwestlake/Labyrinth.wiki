@@ -8,12 +8,12 @@ This guide follows a typical flow: creating a code store, compiling it into a pl
 
 **Step**: Create a new code store by submitting code files that represent the source code for a plugin.
 
-<<CODE>>
+```
 POST /api/plugin/codeStores
-<<END CODE>>
+```
 
 **Sample JSON Body**:
-<<CODE>>
+```
 {
   "name": "Sample Plugin Code Store",
   "description": "This is the source code for Sample Plugin.",
@@ -22,7 +22,7 @@ POST /api/plugin/codeStores
     { "name": "Main.fs", "code": "let x = 42\nprintfn \"Hello, World!\";" }
   ]
 }
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `POST /api/plugin/codeStores` endpoint.
@@ -36,9 +36,9 @@ POST /api/plugin/codeStores
 
 **Step**: Compile the code store created in the previous step into a plugin.
 
-<<CODE>>
+```
 POST /api/plugin/codeStores/{id}/compile
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `POST /api/plugin/codeStores/{id}/compile` endpoint.
@@ -52,9 +52,9 @@ POST /api/plugin/codeStores/{id}/compile
 
 **Step**: Retrieve a list of all compiled plugins.
 
-<<CODE>>
+```
 GET /api/plugin/plugins
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `GET /api/plugin/plugins` endpoint.
@@ -67,9 +67,9 @@ GET /api/plugin/plugins
 
 **Step**: Retrieve a specific compiled plugin by its `id`.
 
-<<CODE>>
+```
 GET /api/plugin/plugins/{id}
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `GET /api/plugin/plugins/{id}` endpoint.
@@ -82,12 +82,12 @@ GET /api/plugin/plugins/{id}
 
 **Step**: Modify the existing code in the code store.
 
-<<CODE>>
+```
 PUT /api/plugin/codeStores/{id}
-<<END CODE>>
+```
 
 **Sample JSON Body**:
-<<CODE>>
+```
 {
   "name": "Updated Plugin Code Store",
   "description": "Updated source code for Sample Plugin.",
@@ -96,7 +96,7 @@ PUT /api/plugin/codeStores/{id}
     { "name": "Main.fs", "code": "let x = 100\nprintfn \"Updated code!\";" }
   ]
 }
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `PUT /api/plugin/codeStores/{id}` endpoint.
@@ -110,9 +110,9 @@ PUT /api/plugin/codeStores/{id}
 
 **Step**: Delete a plugin by its `id`.
 
-<<CODE>>
+```
 DELETE /api/plugin/plugins/{id}
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `DELETE /api/plugin/plugins/{id}` endpoint.
@@ -125,9 +125,9 @@ DELETE /api/plugin/plugins/{id}
 
 **Step**: Delete a code store by its `id`.
 
-<<CODE>>
+```
 DELETE /api/plugin/codeStores/{id}
-<<END CODE>>
+```
 
 **Procedure**:
 1. Go to the **Swagger UI** and locate the `DELETE /api/plugin/codeStores/{id}` endpoint.
