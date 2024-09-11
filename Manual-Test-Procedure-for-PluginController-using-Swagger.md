@@ -12,8 +12,8 @@ This guide follows a typical flow: creating a code store, compiling it into a pl
 POST /api/plugin/codeStores
 ```
 
-**Sample JSON Body**:
-```
+**F# Sample JSON Body**:
+```fsharp
 {
   "name": "Sample Plugin Code Store",
   "description": "This is the source code for Sample Plugin.",
@@ -26,6 +26,24 @@ POST /api/plugin/codeStores
     }
   ]
 }
+
+```
+
+**C# Sample JSON Body**:
+```csharp
+{
+  "name": "Sample Plugin Code Store",
+  "description": "This is the source code for Sample Plugin.",
+  "userId": "admin",
+  "language": "CSharp",
+  "codeFiles": [
+    {
+      "name": "Main.cs",
+      "code": "public class Program { public static void Main() { int x = 42; Console.WriteLine(\"Hello, World!\"); } }"
+    }
+  ]
+}
+
 
 ```
 
