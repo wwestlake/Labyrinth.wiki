@@ -94,13 +94,18 @@ PUT /api/plugin/codeStores/{id}
 **Sample JSON Body**:
 ```
 {
-  "name": "Updated Plugin Code Store",
-  "description": "Updated source code for Sample Plugin.",
+  "name": "Sample Plugin Code Store",
+  "description": "This is the source code for Sample Plugin.",
   "userId": "admin",
+  "language": "FSharp",
   "codeFiles": [
-    { "name": "Main.fs", "code": "let x = 100\nprintfn \"Updated code!\";" }
+    {
+      "name": "Main.fs",
+      "code": "module Main\n\nlet x = 42\nprintfn \"Hello, World!\";"
+    }
   ]
 }
+
 ```
 
 **Procedure**:
