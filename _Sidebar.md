@@ -15,6 +15,9 @@
 ### Use Cases and User Stories
 - [Use-Case:-Plugin-Management-System-for-Labyrinth-MUD-Server](Use-Case%3A-Plugin-Management-System-for-Labyrinth-MUD-Server)
 
+### Test Procedures
+- [Manual-Test-Procedure-for-PluginController](Manual-Test-Procedure-for-PluginController)
+
 
 ### AI Research
 - [Enhancing MUD Games with OpenAI API: A Conceptual Exploration](Enhancing-MUD-Games-with-OpenAI-API%3A-A-Conceptual-Exploration)
