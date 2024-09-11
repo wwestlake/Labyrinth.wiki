@@ -1,179 +1,148 @@
-# Manual Test Procedure for PluginController
+# Manual Test Procedure for PluginController Using Swagger
 
-Below are the API endpoints and corresponding sample requests for testing the `PluginController`. You can use tools like **Postman**, **cURL**, or your favorite HTTP client.
+This guide follows a typical flow: creating a code store, compiling it into a plugin, and retrieving the compiled plugin. You can follow this procedure step by step using Swagger UI.
 
 ## Endpoints
 
-### 1. Retrieve All Plugins
-```
-GET /api/plugin/plugins
-```
+### 1. Create a Code Store
 
-**cURL Example:**
-```
-curl -X GET http://localhost:5000/api/plugin/plugins
-```
+**Step**: Create a new code store by submitting code files that represent the source code for a plugin.
 
----
-
-### 2. Retrieve Plugin by ID
-```
-GET /api/plugin/plugins/{id}
-```
-
-**cURL Example:**
-```
-curl -X GET http://localhost:5000/api/plugin/plugins/{plugin_id}
-```
-
----
-
-### 3. Create a Plugin
-```
-POST /api/plugin/plugins
-```
-
-**Sample JSON Body:**
-```
-{
-  "name": "Test Plugin",
-  "description": "This is a test plugin",
-  "version": "1.0.0",
-  "userId": "admin"
-}
-```
-
-**cURL Example:**
-```
-curl -X POST http://localhost:5000/api/plugin/plugins -H "Content-Type: application/json" -d '{"name":"Test Plugin","description":"This is a test plugin","version":"1.0.0","userId":"admin"}'
-```
-
----
-
-### 4. Update a Plugin
-```
-PUT /api/plugin/plugins/{id}
-```
-
-**Sample JSON Body:**
-```
-{
-  "name": "Updated Plugin",
-  "description": "This is an updated test plugin",
-  "version": "1.0.1",
-  "userId": "admin"
-}
-```
-
-**cURL Example:**
-```
-curl -X PUT http://localhost:5000/api/plugin/plugins/{plugin_id} -H "Content-Type: application/json" -d '{"name":"Updated Plugin","description":"This is an updated test plugin","version":"1.0.1","userId":"admin"}'
-```
-
----
-
-### 5. Delete a Plugin
-```
-DELETE /api/plugin/plugins/{id}
-```
-
-**cURL Example:**
-```
-curl -X DELETE http://localhost:5000/api/plugin/plugins/{plugin_id}
-```
-
----
-
-### 6. Retrieve All Code Stores
-```
-GET /api/plugin/codeStores
-```
-
-**cURL Example:**
-```
-curl -X GET http://localhost:5000/api/plugin/codeStores
-```
-
----
-
-### 7. Retrieve Code Store by ID
-```
-GET /api/plugin/codeStores/{id}
-```
-
-**cURL Example:**
-```
-curl -X GET http://localhost:5000/api/plugin/codeStores/{code_store_id}
-```
-
----
-
-### 8. Create a Code Store
-```
+<<CODE>>
 POST /api/plugin/codeStores
-```
+<<END CODE>>
 
-**Sample JSON Body:**
-```
+**Sample JSON Body**:
+<<CODE>>
 {
-  "name": "Test Code Store",
-  "description": "This is a test code store",
+  "name": "Sample Plugin Code Store",
+  "description": "This is the source code for Sample Plugin.",
   "userId": "admin",
   "codeFiles": [
-    { "name": "Main.fs", "code": "let x = 10" }
+    { "name": "Main.fs", "code": "let x = 42\nprintfn \"Hello, World!\";" }
   ]
 }
-```
+<<END CODE>>
 
-**cURL Example:**
-```
-curl -X POST http://localhost:5000/api/plugin/codeStores -H "Content-Type: application/json" -d '{"name":"Test Code Store","description":"This is a test code store","userId":"admin","codeFiles":[{"name":"Main.fs","code":"let x = 10"}]}'
-```
-
----
-
-### 9. Update a Code Store
-```
-PUT /api/plugin/codeStores/{id}
-```
-
-**Sample JSON Body:**
-```
-{
-  "name": "Updated Code Store",
-  "description": "This is an updated test code store",
-  "userId": "admin",
-  "codeFiles": [
-    { "name": "Main.fs", "code": "let x = 20" }
-  ]
-}
-```
-
-**cURL Example:**
-```
-curl -X PUT http://localhost:5000/api/plugin/codeStores/{code_store_id} -H "Content-Type: application/json" -d '{"name":"Updated Code Store","description":"This is an updated test code store","userId":"admin","codeFiles":[{"name":"Main.fs","code":"let x = 20"}]}'
-```
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `POST /api/plugin/codeStores` endpoint.
+2. Fill in the JSON request body with the appropriate code store details and source code.
+3. Execute the request.
+4. Confirm the creation by noting the returned `id` in the response.
 
 ---
 
-### 10. Delete a Code Store
-```
-DELETE /api/plugin/codeStores/{id}
-```
+### 2. Compile the Code Store
 
-**cURL Example:**
-```
-curl -X DELETE http://localhost:5000/api/plugin/codeStores/{code_store_id}
-```
+**Step**: Compile the code store created in the previous step into a plugin.
 
----
-
-### 11. Compile a Code Store
-```
+<<CODE>>
 POST /api/plugin/codeStores/{id}/compile
-```
+<<END CODE>>
 
-**cURL Example:**
-```
-curl -X POST http://localhost:5000/api/plugin/codeStores/{code_store_id}/compile
-```
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `POST /api/plugin/codeStores/{id}/compile` endpoint.
+2. Replace `{id}` in the URL with the `id` of the code store you created in Step 1.
+3. Execute the request.
+4. Check for errors in the response. If the compilation is successful, the plugin will be created, and the response will include the plugin information.
+
+---
+
+### 3. Retrieve All Plugins
+
+**Step**: Retrieve a list of all compiled plugins.
+
+<<CODE>>
+GET /api/plugin/plugins
+<<END CODE>>
+
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `GET /api/plugin/plugins` endpoint.
+2. Execute the request.
+3. Review the list of compiled plugins and confirm that the newly compiled plugin from Step 2 is listed.
+
+---
+
+### 4. Retrieve a Plugin by ID
+
+**Step**: Retrieve a specific compiled plugin by its `id`.
+
+<<CODE>>
+GET /api/plugin/plugins/{id}
+<<END CODE>>
+
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `GET /api/plugin/plugins/{id}` endpoint.
+2. Replace `{id}` with the plugin's `id` from the previous step.
+3. Execute the request and review the details of the plugin.
+
+---
+
+### 5. Update a Code Store
+
+**Step**: Modify the existing code in the code store.
+
+<<CODE>>
+PUT /api/plugin/codeStores/{id}
+<<END CODE>>
+
+**Sample JSON Body**:
+<<CODE>>
+{
+  "name": "Updated Plugin Code Store",
+  "description": "Updated source code for Sample Plugin.",
+  "userId": "admin",
+  "codeFiles": [
+    { "name": "Main.fs", "code": "let x = 100\nprintfn \"Updated code!\";" }
+  ]
+}
+<<END CODE>>
+
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `PUT /api/plugin/codeStores/{id}` endpoint.
+2. Replace `{id}` with the `id` of the code store.
+3. Update the code or any other fields in the request body.
+4. Execute the request and verify that the code store has been updated.
+
+---
+
+### 6. Delete a Plugin
+
+**Step**: Delete a plugin by its `id`.
+
+<<CODE>>
+DELETE /api/plugin/plugins/{id}
+<<END CODE>>
+
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `DELETE /api/plugin/plugins/{id}` endpoint.
+2. Replace `{id}` with the `id` of the plugin you want to delete.
+3. Execute the request and verify that the plugin has been deleted.
+
+---
+
+### 7. Delete a Code Store
+
+**Step**: Delete a code store by its `id`.
+
+<<CODE>>
+DELETE /api/plugin/codeStores/{id}
+<<END CODE>>
+
+**Procedure**:
+1. Go to the **Swagger UI** and locate the `DELETE /api/plugin/codeStores/{id}` endpoint.
+2. Replace `{id}` with the `id` of the code store you want to delete.
+3. Execute the request and verify that the code store has been deleted.
+
+---
+
+## Complete Flow
+
+1. **Create a Code Store** (Step 1).
+2. **Compile the Code Store** into a Plugin (Step 2).
+3. **Retrieve the Compiled Plugin** (Steps 3 & 4).
+4. **Update or Delete the Code Store or Plugin** as needed (Steps 5-7).
+
+This flow allows you to test the plugin management and code compilation features of the `PluginController` in a logical order.
+
+Let me know if you'd like more details or additional steps in this procedure!
