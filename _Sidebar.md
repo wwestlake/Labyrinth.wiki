@@ -17,7 +17,7 @@
 
 ### Test Procedures
 - [Manual-Test-Procedure-for-PluginController](Manual-Test-Procedure-for-PluginController)
-
+- [Manual-Test-Procedure-for-PluginController-using-Swagger](Manual-Test-Procedure-for-PluginController-using-Swagger)
 
 ### AI Research
 - [Enhancing MUD Games with OpenAI API: A Conceptual Exploration](Enhancing-MUD-Games-with-OpenAI-API%3A-A-Conceptual-Exploration)
