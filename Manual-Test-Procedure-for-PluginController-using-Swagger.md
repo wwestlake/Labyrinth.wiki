@@ -19,7 +19,10 @@ POST /api/plugin/codeStores
   "description": "This is the source code for Sample Plugin.",
   "userId": "admin",
   "codeFiles": [
-    { "name": "Main.fs", "code": "let x = 42\nprintfn \"Hello, World!\";" }
+    {
+      "name": "Main.fs",
+      "code": "module Main\n\nlet x = 42\nprintfn \"Hello, World!\";"
+    }
   ]
 }
 ```
