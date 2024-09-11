@@ -18,6 +18,7 @@ POST /api/plugin/codeStores
   "name": "Sample Plugin Code Store",
   "description": "This is the source code for Sample Plugin.",
   "userId": "admin",
+  "language": "FSharp",
   "codeFiles": [
     {
       "name": "Main.fs",
@@ -25,6 +26,7 @@ POST /api/plugin/codeStores
     }
   ]
 }
+
 ```
 
 **Procedure**:
