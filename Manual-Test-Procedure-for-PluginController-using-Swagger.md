@@ -109,8 +109,8 @@ GET /api/plugin/plugins/{id}
 PUT /api/plugin/codeStores/{id}
 ```
 
-**Sample JSON Body**:
-```
+**F# Sample JSON Body**:
+```json
 {
   "name": "Sample Plugin Code Store",
   "description": "This is the source code for Sample Plugin.",
@@ -123,6 +123,24 @@ PUT /api/plugin/codeStores/{id}
     }
   ]
 }
+
+```
+
+**C# Sample JSON Body**:
+```json
+{
+  "name": "Sample Plugin Code Store",
+  "description": "This is the source code for Sample Plugin.",
+  "userId": "admin",
+  "language": "CSharp",
+  "codeFiles": [
+    {
+      "name": "Main.cs",
+      "code": "public class Program { public static void Main() { int x = 42; Console.WriteLine(\"Hello, World!\"); } }"
+    }
+  ]
+}
+
 
 ```
 
