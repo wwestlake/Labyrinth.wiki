@@ -8,6 +8,9 @@
 ### Getting Started Guides
 - [Getting-Started-with-ANTLR-for-.NET-8:-A-Step‐by‐Step-Guide-for-Beginners](Getting-Started-with-ANTLR-for-.NET-8%3A-A-Step‐by‐Step-Guide-for-Beginners)
 
+### How To's
+- [Dynamic-API-URL-Configuration-in-React](Dynamic-API-URL-Configuration-in-React)
+
 ### Data Requirements
 - [Detailed Report on API Endpoints for Game UI Development](Detailed-Report-on-API-Endpoints-for-Game-UI-Development)
 - [API Handling in React: Best Practices](API-Handling-in-React-Best-Practices)
