@@ -31,7 +31,7 @@ React uses environment variables to control various aspects of the app. We will 
 2. **Define API URL in Each Environment File**:
    In each environment file, define a variable that holds the API URL. React requires the environment variables to be prefixed with `REACT_APP_`.
 
-   <<CODE>>
+   ```
    # .env.development
    REACT_APP_API_URL=http://localhost:5001/api
 
@@ -40,12 +40,12 @@ React uses environment variables to control various aspects of the app. We will 
 
    # .env.staging (optional)
    REACT_APP_API_URL=https://staging-api.yourapp.com
-   <<END CODE>>
+   ```
 
 3. **Access Environment Variables in the Code**:
    Use `process.env.REACT_APP_API_URL` to access the API URL in the application code.
 
-   <<CODE>>
+   ```
    const API_BASE_URL = process.env.REACT_APP_API_URL;
 
    export const getPlugins = async () => {
@@ -56,7 +56,7 @@ React uses environment variables to control various aspects of the app. We will 
        console.error('Error fetching plugins:', error);
      }
    };
-   <<END CODE>>
+   ```
 
 ---
 
@@ -70,19 +70,19 @@ During local development, React's development server can be configured to proxy 
 1. **Configure Proxy in `package.json`**:
    Add the proxy configuration to `package.json` to forward API requests to the backend during development.
 
-   <<CODE>>
+   ```
    // package.json
    {
      "name": "my-app",
      "version": "0.1.0",
      "proxy": "http://localhost:5001"
    }
-   <<END CODE>>
+   ```
 
 2. **Use Relative URLs in Development**:
    When proxying, you can use relative URLs (e.g., `/api/plugins`) in your API calls, and React will automatically forward requests to the correct backend.
 
-   <<CODE>>
+   ```
    export const getPlugins = async () => {
      try {
        const response = await fetch(`/api/plugins`);
@@ -91,7 +91,7 @@ During local development, React's development server can be configured to proxy 
        console.error('Error fetching plugins:', error);
      }
    };
-   <<END CODE>>
+   ```
 
 ---
 
@@ -124,7 +124,7 @@ In case environment variables are missing, we can implement a fallback mechanism
 
 ### 4.2. Example of Fallback in Code
 
-<<CODE>>
+```
 const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://default-api.yourapp.com';
 
 export const getPlugins = async () => {
@@ -135,7 +135,7 @@ export const getPlugins = async () => {
     console.error('Error fetching plugins:', error);
   }
 };
-<<END CODE>>
+```
 
 This ensures that if the environment variable is not set, the app defaults to a safe fallback API URL.
 
