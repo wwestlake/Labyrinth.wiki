@@ -39,7 +39,7 @@ POST /api/plugin/codeStores
   "codeFiles": [
     {
       "name": "Main.cs",
-      "code": "public class Program { public static void Main() { int x = 42; Console.WriteLine(\"Hello, World!\"); } }"
+      "code": "using System; public class Program { public static void Main() { int x = 42; Console.WriteLine(\"Hello, World!\"); } }"
     }
   ]
 }
