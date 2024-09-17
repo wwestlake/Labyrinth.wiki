@@ -10,7 +10,7 @@
 
 ### Language Design
 - [LLFS-Command-Execution-Specification](LLFS-Command-Execution-Specification)
-- [LabLang Language Specification](LabLang-Language-Specification)
+- [LLFS-Language-Specification](LLFS-Language-Specification)
 
 ### How To's
 - [Dynamic-API-URL-Configuration-in-React](Dynamic-API-URL-Configuration-in-React)
