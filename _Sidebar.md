@@ -8,6 +8,10 @@
 ### Getting Started Guides
 - [Getting-Started-with-ANTLR-for-.NET-8:-A-Step‐by‐Step-Guide-for-Beginners](Getting-Started-with-ANTLR-for-.NET-8%3A-A-Step‐by‐Step-Guide-for-Beginners)
 
+### Language Design
+- [LLFS-Command-Execution-Specification](LLFS-Command-Execution-Specification)
+- [LabLang Language Specification](LabLang-Language-Specification)
+
 ### How To's
 - [Dynamic-API-URL-Configuration-in-React](Dynamic-API-URL-Configuration-in-React)
 
@@ -45,7 +49,6 @@
 - [MUD Hybrid Room System Architecture](MUD-Hybrid-Room-System-Architecture)
 - [Architecture for Compiling and Executing C# Code within a MUD Server](Architecture-for-Compiling-and-Executing-C%23-Code-within-a-MUD-Server)
 - [Concept Proposal: Dual-Mode Operation for React Web App](Concept-Proposal%3A-Dual-Mode-Operation-for-React-Web-App)
-- [LabLang Language Specification](LabLang-Language-Specification)
 - [Designing-a-Plugin-Architecture-for-Multi‐User-Dungeon-(MUD)-Systems:-Principles,-Approaches,-and-Best-Practices](Designing-a-Plugin-Architecture-for-Multi‐User-Dungeon-(MUD)-Systems%3A-Principles,-Approaches,-and-Best-Practices)
 
 ### Design Documents
