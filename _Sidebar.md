@@ -39,6 +39,7 @@
 - [Message‐Passing-Specification-for-MUD-Game-Using-SignalR-and-Akka.NET](Message‐Passing-Specification-for-MUD-Game-Using-SignalR-and-Akka.NET)
 - [Tech Note: Payload Types for Messaging System in MUD Game](Tech-Note%3A-Payload-Types-for-Messaging-System-in-MUD-Game)
 - [Designing a Messaging Protocol Stack for a MUD Game with AI Integration](Designing-a-Messaging-Protocol-Stack-for-a-MUD-Game-with-AI-Integration)
+- [MUD-Dungeon-Creation-with-GPT-Assistance](MUD-Dungeon-Creation-with-GPT-Assistance)
 
 ### Architecture Documents
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
