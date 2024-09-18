@@ -65,41 +65,41 @@ We will design the following API endpoints in the **.NET 8 Web API** backend. Th
 
 1. **POST `/theme/create`**
    - **Request**: 
-   <<CODE>>
+   ```
    {
      "name": "Dark Dungeon",
      "description": "This theme is for a dark, eerie world filled with shadows and ancient curses."
    }
-   <<END CODE>>
+   ```
    - **Response**: 
-   <<CODE>>
+   ```
    {
      "themeId": "uuid",
      "message": "Theme created successfully"
    }
-   <<END CODE>>
+   ```
 
 2. **GET `/theme/:themeId`**
    - **Request**: `{ themeId }`
    - **Response**:
-   <<CODE>>
+   ```
    {
      "name": "Dark Dungeon",
      "description": "This theme is for a dark, eerie world..."
    }
-   <<END CODE>>
+   ```
 
 3. **POST `/gpt/fillForm`**
    - **Request**:
-   <<CODE>>
+   ```
    {
      "themeId": "uuid",
      "entityType": "room",
      "partialData": { "description": "A dimly lit cave" }
    }
-   <<END CODE>>
+   ```
    - **Response**:
-   <<CODE>>
+   ```
    {
      "filledData": {
        "name": "Forgotten Cavern",
@@ -107,28 +107,28 @@ We will design the following API endpoints in the **.NET 8 Web API** backend. Th
        "items": ["Skeleton Key", "Ancient Scroll"]
      }
    }
-   <<END CODE>>
+   ```
 
 4. **POST `/gpt/retryField`**
    - **Request**:
-   <<CODE>>
+   ```
    {
      "themeId": "uuid",
      "entityType": "item",
      "field": "description",
      "currentData": "A rusty sword"
    }
-   <<END CODE>>
+   ```
    - **Response**:
-   <<CODE>>
+   ```
    {
      "newDescription": "An ancient sword with glowing runes carved into the blade"
    }
-   <<END CODE>>
+   ```
 
 5. **POST `/entity/save`** (for rooms, items, or quests)
    - **Request**:
-   <<CODE>>
+   ```
    {
      "entityType": "item",
      "data": {
@@ -136,14 +136,14 @@ We will design the following API endpoints in the **.NET 8 Web API** backend. Th
        "description": "A sword with a shimmering blade that glows in darkness..."
      }
    }
-   <<END CODE>>
+   ```
    - **Response**:
-   <<CODE>>
+   ```
    {
      "entityId": "uuid",
      "message": "Item saved successfully"
    }
-   <<END CODE>>
+   ```
 
 ---
 
@@ -152,11 +152,11 @@ We will design the following API endpoints in the **.NET 8 Web API** backend. Th
 When a user submits partially filled data, the backend constructs a dynamic prompt for GPT based on the theme and entity type.
 
 #### Example Prompt for Room Generation:
-<<CODE>>
+```
 Theme: Dark Dungeon
 User Input: { "description": "A dimly lit cave with echoes of dripping water." }
 GPT Task: Based on the theme and user input, generate a complete room description.
-<<END CODE>>
+```
 
 This prompt helps GPT to align the generated content with the current dungeon theme.
 
@@ -167,7 +167,7 @@ This prompt helps GPT to align the generated content with the current dungeon th
 In React, **Axios** can be used for API communication. Here’s how the GPT request and form submission would work.
 
 #### Service Call to Fill Form with GPT
-<<CODE>>
+```
 import axios from 'axios';
 
 export const fillFormWithGPT = async (themeId, entityType, partialData) => {
@@ -178,7 +178,7 @@ export const fillFormWithGPT = async (themeId, entityType, partialData) => {
   });
   return response.data;
 };
-<<END CODE>>
+```
 
 The response from this API will contain the filled form data, which can be used to update the UI.
 
@@ -196,7 +196,7 @@ Below is a general structure for the .NET 8 Web API:
 Use MongoDB for storing themes, rooms, items, and quests.
 
 #### **API Endpoint for Filling Forms with GPT**
-<<CODE>>
+```
 [HttpPost("gpt/fillForm")]
 public async Task<IActionResult> FillFormWithGPT([FromBody] GPTFormRequest request)
 {
@@ -207,10 +207,10 @@ public async Task<IActionResult> FillFormWithGPT([FromBody] GPTFormRequest reque
 
     return Ok(new { filledData = gptResponse });
 }
-<<END CODE>>
+```
 
 #### **MongoDB Model for CodeStore**
-<<CODE>>
+```
 public class CodeStore
 {
     [BsonId]
@@ -223,7 +223,7 @@ public class CodeStore
     public List<CodeFile> CodeFiles { get; set; } = new List<CodeFile>();
     public SupportedLanguages Language { get; set; }
 }
-<<END CODE>>
+```
 
 This example demonstrates how we can store rooms, items, and quests in MongoDB.
 
