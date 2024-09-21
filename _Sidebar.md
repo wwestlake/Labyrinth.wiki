@@ -42,6 +42,7 @@
 - [MUD-Dungeon-Creation-with-GPT-Assistance](MUD-Dungeon-Creation-with-GPT-Assistance)
 
 ### Architecture Documents
+- [Designing-a-Hub‐and‐Leaf-Architecture-for-Multi‐Server-MUDs](Designing-a-Hub‐and‐Leaf-Architecture-for-Multi‐Server-MUDs)
 - [Architecture Document for Character Management](Architecture-Document-for-Character-Management)
 - [Character Architecture for Labyrinth MUD](Character-Architecture-for-Labyrinth-MUD)
 - [Command Processing Architecture with Rules Engine Integration](Command-Processing-Architecture-with-Rules-Engine-Integration)
